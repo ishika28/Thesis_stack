@@ -1,0 +1,1650 @@
+Graph files not found. Building graph first...
+[WARN] Skipping invalid JSON at line 572966
+[WARN] Skipping invalid JSON at line 573456
+[WARN] Total invalid JSON lines skipped: 2
+
+PASS1 done.
+Users: 58867 Items: 261728 Positive edges: 463714
+Split counts: {'train': 370745, 'val': 46461, 'test': 46508}
+[WARN] Skipping invalid JSON at line 572966
+[WARN] Skipping invalid JSON at line 573456
+[WARN] Total invalid JSON lines skipped: 2
+
+✅ Saved graph files to: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent
+Loaded edges. Users=58,867 Items=261,728 Train=370,745 Val=46,461 Test=46,508
+Using device: cuda
+Epoch 01 | loss=0.693058
+VAL metrics:
+  K=10: P=0.0126 R=0.1259 NDCG=0.0674 COV=0.4442 LogPop=0.9407 SI=17.9135 (sampled(1pos+neg))
+  K=20: P=0.0106 R=0.2118 NDCG=0.0888 COV=0.7331 LogPop=0.8583 SI=18.0323 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2118)
+Epoch 02 | loss=0.692322
+VAL metrics:
+  K=10: P=0.0155 R=0.1548 NDCG=0.0854 COV=0.4020 LogPop=1.0093 SI=17.8145 (sampled(1pos+neg))
+  K=20: P=0.0116 R=0.2328 NDCG=0.1050 COV=0.6435 LogPop=0.9292 SI=17.9301 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2328)
+Epoch 03 | loss=0.690229
+VAL metrics:
+  K=10: P=0.0181 R=0.1808 NDCG=0.1023 COV=0.3812 LogPop=1.0566 SI=17.7463 (sampled(1pos+neg))
+  K=20: P=0.0128 R=0.2555 NDCG=0.1210 COV=0.6092 LogPop=0.9639 SI=17.8800 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2555)
+Epoch 04 | loss=0.686320
+VAL metrics:
+  K=10: P=0.0197 R=0.1971 NDCG=0.1153 COV=0.3696 LogPop=1.0900 SI=17.6981 (sampled(1pos+neg))
+  K=20: P=0.0135 R=0.2704 NDCG=0.1338 COV=0.5966 LogPop=0.9841 SI=17.8509 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2704)
+Epoch 05 | loss=0.681084
+VAL metrics:
+  K=10: P=0.0208 R=0.2075 NDCG=0.1243 COV=0.3626 LogPop=1.1147 SI=17.6625 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2796 NDCG=0.1425 COV=0.5908 LogPop=0.9970 SI=17.8323 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2796)
+Epoch 06 | loss=0.673789
+VAL metrics:
+  K=10: P=0.0214 R=0.2140 NDCG=0.1317 COV=0.3589 LogPop=1.1326 SI=17.6366 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2845 NDCG=0.1495 COV=0.5877 LogPop=1.0055 SI=17.8200 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2845)
+Epoch 07 | loss=0.665424
+VAL metrics:
+  K=10: P=0.0221 R=0.2205 NDCG=0.1386 COV=0.3571 LogPop=1.1457 SI=17.6178 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2885 NDCG=0.1557 COV=0.5853 LogPop=1.0119 SI=17.8108 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2885)
+Epoch 08 | loss=0.655314
+VAL metrics:
+  K=10: P=0.0227 R=0.2268 NDCG=0.1449 COV=0.3553 LogPop=1.1587 SI=17.5989 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2930 NDCG=0.1616 COV=0.5829 LogPop=1.0169 SI=17.8035 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2930)
+Epoch 09 | loss=0.644193
+VAL metrics:
+  K=10: P=0.0230 R=0.2301 NDCG=0.1495 COV=0.3544 LogPop=1.1686 SI=17.5848 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2952 NDCG=0.1658 COV=0.5806 LogPop=1.0205 SI=17.7983 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2952)
+Epoch 10 | loss=0.631502
+VAL metrics:
+  K=10: P=0.0233 R=0.2327 NDCG=0.1534 COV=0.3536 LogPop=1.1768 SI=17.5729 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2968 NDCG=0.1695 COV=0.5788 LogPop=1.0234 SI=17.7942 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2968)
+Epoch 11 | loss=0.617886
+VAL metrics:
+  K=10: P=0.0236 R=0.2357 NDCG=0.1566 COV=0.3528 LogPop=1.1842 SI=17.5622 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2990 NDCG=0.1726 COV=0.5775 LogPop=1.0260 SI=17.7904 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.2990)
+Epoch 12 | loss=0.602591
+VAL metrics:
+  K=10: P=0.0238 R=0.2376 NDCG=0.1593 COV=0.3517 LogPop=1.1910 SI=17.5524 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3012 NDCG=0.1753 COV=0.5764 LogPop=1.0284 SI=17.7870 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3012)
+Epoch 13 | loss=0.586251
+VAL metrics:
+  K=10: P=0.0240 R=0.2401 NDCG=0.1616 COV=0.3510 LogPop=1.1968 SI=17.5440 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3020 NDCG=0.1772 COV=0.5748 LogPop=1.0303 SI=17.7842 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3020)
+Epoch 14 | loss=0.569610
+VAL metrics:
+  K=10: P=0.0242 R=0.2424 NDCG=0.1633 COV=0.3503 LogPop=1.2022 SI=17.5362 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3040 NDCG=0.1788 COV=0.5737 LogPop=1.0322 SI=17.7815 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3040)
+Epoch 15 | loss=0.551406
+VAL metrics:
+  K=10: P=0.0244 R=0.2441 NDCG=0.1651 COV=0.3496 LogPop=1.2070 SI=17.5293 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3052 NDCG=0.1805 COV=0.5729 LogPop=1.0335 SI=17.7796 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3052)
+Epoch 16 | loss=0.533276
+VAL metrics:
+  K=10: P=0.0246 R=0.2457 NDCG=0.1664 COV=0.3491 LogPop=1.2117 SI=17.5226 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3058 NDCG=0.1815 COV=0.5722 LogPop=1.0350 SI=17.7775 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3058)
+Epoch 17 | loss=0.514469
+VAL metrics:
+  K=10: P=0.0247 R=0.2469 NDCG=0.1675 COV=0.3485 LogPop=1.2148 SI=17.5181 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3063 NDCG=0.1825 COV=0.5715 LogPop=1.0361 SI=17.7758 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3063)
+Epoch 18 | loss=0.495945
+VAL metrics:
+  K=10: P=0.0248 R=0.2478 NDCG=0.1685 COV=0.3482 LogPop=1.2181 SI=17.5133 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3071 NDCG=0.1835 COV=0.5711 LogPop=1.0371 SI=17.7744 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3071)
+Epoch 19 | loss=0.477309
+VAL metrics:
+  K=10: P=0.0250 R=0.2496 NDCG=0.1697 COV=0.3478 LogPop=1.2211 SI=17.5089 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3079 NDCG=0.1843 COV=0.5709 LogPop=1.0379 SI=17.7733 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3079)
+Epoch 20 | loss=0.459177
+VAL metrics:
+  K=10: P=0.0251 R=0.2509 NDCG=0.1704 COV=0.3478 LogPop=1.2241 SI=17.5046 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3086 NDCG=0.1849 COV=0.5703 LogPop=1.0386 SI=17.7722 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3086)
+Epoch 21 | loss=0.442276
+VAL metrics:
+  K=10: P=0.0252 R=0.2519 NDCG=0.1712 COV=0.3479 LogPop=1.2264 SI=17.5013 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3087 NDCG=0.1855 COV=0.5702 LogPop=1.0394 SI=17.7712 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3087)
+Epoch 22 | loss=0.422719
+VAL metrics:
+  K=10: P=0.0252 R=0.2521 NDCG=0.1717 COV=0.3479 LogPop=1.2284 SI=17.4984 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3081 NDCG=0.1857 COV=0.5703 LogPop=1.0398 SI=17.7705 (sampled(1pos+neg))
+Epoch 23 | loss=0.406003
+VAL metrics:
+  K=10: P=0.0252 R=0.2524 NDCG=0.1720 COV=0.3475 LogPop=1.2302 SI=17.4958 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3089 NDCG=0.1862 COV=0.5701 LogPop=1.0404 SI=17.7696 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3089)
+Epoch 24 | loss=0.388510
+VAL metrics:
+  K=10: P=0.0253 R=0.2527 NDCG=0.1726 COV=0.3478 LogPop=1.2320 SI=17.4932 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3088 NDCG=0.1867 COV=0.5701 LogPop=1.0409 SI=17.7689 (sampled(1pos+neg))
+Epoch 25 | loss=0.372401
+VAL metrics:
+  K=10: P=0.0253 R=0.2531 NDCG=0.1730 COV=0.3480 LogPop=1.2333 SI=17.4914 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3090 NDCG=0.1870 COV=0.5703 LogPop=1.0413 SI=17.7683 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3090)
+Epoch 26 | loss=0.356895
+VAL metrics:
+  K=10: P=0.0254 R=0.2539 NDCG=0.1734 COV=0.3479 LogPop=1.2348 SI=17.4891 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3090 NDCG=0.1872 COV=0.5700 LogPop=1.0419 SI=17.7675 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3090)
+Epoch 27 | loss=0.341545
+VAL metrics:
+  K=10: P=0.0255 R=0.2549 NDCG=0.1737 COV=0.3480 LogPop=1.2361 SI=17.4873 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3096 NDCG=0.1875 COV=0.5702 LogPop=1.0422 SI=17.7671 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3096)
+Epoch 28 | loss=0.328656
+VAL metrics:
+  K=10: P=0.0255 R=0.2552 NDCG=0.1737 COV=0.3482 LogPop=1.2373 SI=17.4856 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3096 NDCG=0.1874 COV=0.5705 LogPop=1.0424 SI=17.7667 (sampled(1pos+neg))
+Epoch 29 | loss=0.313995
+VAL metrics:
+  K=10: P=0.0255 R=0.2548 NDCG=0.1735 COV=0.3484 LogPop=1.2379 SI=17.4848 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3100 NDCG=0.1874 COV=0.5707 LogPop=1.0426 SI=17.7664 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3100)
+Epoch 30 | loss=0.300896
+VAL metrics:
+  K=10: P=0.0255 R=0.2552 NDCG=0.1738 COV=0.3485 LogPop=1.2386 SI=17.4837 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3109 NDCG=0.1877 COV=0.5707 LogPop=1.0429 SI=17.7660 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3109)
+Epoch 31 | loss=0.288103
+VAL metrics:
+  K=10: P=0.0256 R=0.2556 NDCG=0.1739 COV=0.3486 LogPop=1.2396 SI=17.4823 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3110 NDCG=0.1879 COV=0.5707 LogPop=1.0431 SI=17.7657 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3110)
+Epoch 32 | loss=0.276685
+VAL metrics:
+  K=10: P=0.0256 R=0.2557 NDCG=0.1741 COV=0.3488 LogPop=1.2402 SI=17.4814 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3111 NDCG=0.1880 COV=0.5712 LogPop=1.0434 SI=17.7654 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3111)
+Epoch 33 | loss=0.265123
+VAL metrics:
+  K=10: P=0.0256 R=0.2562 NDCG=0.1743 COV=0.3490 LogPop=1.2408 SI=17.4805 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3109 NDCG=0.1880 COV=0.5713 LogPop=1.0436 SI=17.7650 (sampled(1pos+neg))
+Epoch 34 | loss=0.255316
+VAL metrics:
+  K=10: P=0.0257 R=0.2566 NDCG=0.1744 COV=0.3492 LogPop=1.2413 SI=17.4798 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3109 NDCG=0.1880 COV=0.5717 LogPop=1.0439 SI=17.7646 (sampled(1pos+neg))
+Epoch 35 | loss=0.243691
+VAL metrics:
+  K=10: P=0.0257 R=0.2567 NDCG=0.1743 COV=0.3494 LogPop=1.2419 SI=17.4790 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3110 NDCG=0.1879 COV=0.5720 LogPop=1.0441 SI=17.7643 (sampled(1pos+neg))
+Epoch 36 | loss=0.233969
+VAL metrics:
+  K=10: P=0.0257 R=0.2566 NDCG=0.1743 COV=0.3497 LogPop=1.2420 SI=17.4789 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3112 NDCG=0.1881 COV=0.5723 LogPop=1.0442 SI=17.7641 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3112)
+Epoch 37 | loss=0.225779
+VAL metrics:
+  K=10: P=0.0257 R=0.2569 NDCG=0.1743 COV=0.3499 LogPop=1.2422 SI=17.4785 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3112 NDCG=0.1880 COV=0.5727 LogPop=1.0443 SI=17.7640 (sampled(1pos+neg))
+Epoch 38 | loss=0.216657
+VAL metrics:
+  K=10: P=0.0257 R=0.2566 NDCG=0.1744 COV=0.3501 LogPop=1.2426 SI=17.4779 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3115 NDCG=0.1882 COV=0.5732 LogPop=1.0444 SI=17.7639 (sampled(1pos+neg))
+  ✅ Saved best model to /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/model/best_model.pt (val Recall@20=0.3115)
+Epoch 39 | loss=0.209541
+VAL metrics:
+  K=10: P=0.0256 R=0.2562 NDCG=0.1741 COV=0.3505 LogPop=1.2424 SI=17.4782 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3111 NDCG=0.1879 COV=0.5735 LogPop=1.0445 SI=17.7638 (sampled(1pos+neg))
+Epoch 40 | loss=0.202217
+VAL metrics:
+  K=10: P=0.0256 R=0.2563 NDCG=0.1741 COV=0.3510 LogPop=1.2423 SI=17.4783 (sampled(1pos+neg))
+  K=20: P=0.0156 R=0.3110 NDCG=0.1879 COV=0.5740 LogPop=1.0445 SI=17.7638 (sampled(1pos+neg))
+Epoch 41 | loss=0.193151
+VAL metrics:
+  K=10: P=0.0257 R=0.2565 NDCG=0.1740 COV=0.3514 LogPop=1.2425 SI=17.4781 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3107 NDCG=0.1877 COV=0.5743 LogPop=1.0446 SI=17.7636 (sampled(1pos+neg))
+Epoch 42 | loss=0.186330
+VAL metrics:
+  K=10: P=0.0256 R=0.2564 NDCG=0.1739 COV=0.3516 LogPop=1.2426 SI=17.4779 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3105 NDCG=0.1875 COV=0.5749 LogPop=1.0445 SI=17.7637 (sampled(1pos+neg))
+Epoch 43 | loss=0.179122
+VAL metrics:
+  K=10: P=0.0257 R=0.2565 NDCG=0.1738 COV=0.3518 LogPop=1.2425 SI=17.4780 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3108 NDCG=0.1875 COV=0.5753 LogPop=1.0445 SI=17.7637 (sampled(1pos+neg))
+Epoch 44 | loss=0.173575
+VAL metrics:
+  K=10: P=0.0256 R=0.2564 NDCG=0.1737 COV=0.3522 LogPop=1.2424 SI=17.4783 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3106 NDCG=0.1874 COV=0.5760 LogPop=1.0443 SI=17.7640 (sampled(1pos+neg))
+Epoch 45 | loss=0.166715
+VAL metrics:
+  K=10: P=0.0256 R=0.2560 NDCG=0.1735 COV=0.3523 LogPop=1.2422 SI=17.4785 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3102 NDCG=0.1872 COV=0.5764 LogPop=1.0443 SI=17.7640 (sampled(1pos+neg))
+Epoch 46 | loss=0.160496
+VAL metrics:
+  K=10: P=0.0256 R=0.2557 NDCG=0.1734 COV=0.3525 LogPop=1.2421 SI=17.4787 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3105 NDCG=0.1872 COV=0.5768 LogPop=1.0443 SI=17.7640 (sampled(1pos+neg))
+Epoch 47 | loss=0.156663
+VAL metrics:
+  K=10: P=0.0255 R=0.2555 NDCG=0.1733 COV=0.3530 LogPop=1.2419 SI=17.4789 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3103 NDCG=0.1871 COV=0.5772 LogPop=1.0441 SI=17.7643 (sampled(1pos+neg))
+Epoch 48 | loss=0.152160
+VAL metrics:
+  K=10: P=0.0255 R=0.2555 NDCG=0.1732 COV=0.3532 LogPop=1.2417 SI=17.4793 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3103 NDCG=0.1871 COV=0.5777 LogPop=1.0441 SI=17.7643 (sampled(1pos+neg))
+Epoch 49 | loss=0.145778
+VAL metrics:
+  K=10: P=0.0255 R=0.2551 NDCG=0.1731 COV=0.3536 LogPop=1.2415 SI=17.4795 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3101 NDCG=0.1870 COV=0.5781 LogPop=1.0440 SI=17.7645 (sampled(1pos+neg))
+Epoch 50 | loss=0.142077
+VAL metrics:
+  K=10: P=0.0255 R=0.2554 NDCG=0.1731 COV=0.3541 LogPop=1.2414 SI=17.4797 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3102 NDCG=0.1869 COV=0.5785 LogPop=1.0441 SI=17.7644 (sampled(1pos+neg))
+Epoch 51 | loss=0.137560
+VAL metrics:
+  K=10: P=0.0255 R=0.2552 NDCG=0.1729 COV=0.3544 LogPop=1.2411 SI=17.4801 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3097 NDCG=0.1867 COV=0.5789 LogPop=1.0440 SI=17.7645 (sampled(1pos+neg))
+Epoch 52 | loss=0.133052
+VAL metrics:
+  K=10: P=0.0255 R=0.2550 NDCG=0.1727 COV=0.3548 LogPop=1.2406 SI=17.4808 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3101 NDCG=0.1866 COV=0.5792 LogPop=1.0440 SI=17.7645 (sampled(1pos+neg))
+Epoch 53 | loss=0.129401
+VAL metrics:
+  K=10: P=0.0255 R=0.2551 NDCG=0.1727 COV=0.3551 LogPop=1.2403 SI=17.4813 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3102 NDCG=0.1866 COV=0.5795 LogPop=1.0438 SI=17.7647 (sampled(1pos+neg))
+Epoch 54 | loss=0.125160
+VAL metrics:
+  K=10: P=0.0254 R=0.2543 NDCG=0.1724 COV=0.3556 LogPop=1.2399 SI=17.4819 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3106 NDCG=0.1866 COV=0.5800 LogPop=1.0437 SI=17.7649 (sampled(1pos+neg))
+Epoch 55 | loss=0.122633
+VAL metrics:
+  K=10: P=0.0254 R=0.2542 NDCG=0.1723 COV=0.3560 LogPop=1.2395 SI=17.4824 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3106 NDCG=0.1865 COV=0.5805 LogPop=1.0435 SI=17.7652 (sampled(1pos+neg))
+Epoch 56 | loss=0.118287
+VAL metrics:
+  K=10: P=0.0254 R=0.2540 NDCG=0.1721 COV=0.3562 LogPop=1.2392 SI=17.4829 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3101 NDCG=0.1862 COV=0.5807 LogPop=1.0433 SI=17.7655 (sampled(1pos+neg))
+Epoch 57 | loss=0.115325
+VAL metrics:
+  K=10: P=0.0254 R=0.2537 NDCG=0.1719 COV=0.3566 LogPop=1.2389 SI=17.4833 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3100 NDCG=0.1861 COV=0.5811 LogPop=1.0432 SI=17.7656 (sampled(1pos+neg))
+Epoch 58 | loss=0.112324
+VAL metrics:
+  K=10: P=0.0254 R=0.2536 NDCG=0.1718 COV=0.3571 LogPop=1.2384 SI=17.4840 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3096 NDCG=0.1859 COV=0.5816 LogPop=1.0430 SI=17.7659 (sampled(1pos+neg))
+Epoch 59 | loss=0.109515
+VAL metrics:
+  K=10: P=0.0253 R=0.2534 NDCG=0.1716 COV=0.3574 LogPop=1.2379 SI=17.4847 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3098 NDCG=0.1858 COV=0.5822 LogPop=1.0429 SI=17.7661 (sampled(1pos+neg))
+Epoch 60 | loss=0.106753
+VAL metrics:
+  K=10: P=0.0253 R=0.2531 NDCG=0.1715 COV=0.3578 LogPop=1.2375 SI=17.4854 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3098 NDCG=0.1858 COV=0.5825 LogPop=1.0427 SI=17.7663 (sampled(1pos+neg))
+Epoch 61 | loss=0.103353
+VAL metrics:
+  K=10: P=0.0253 R=0.2530 NDCG=0.1714 COV=0.3582 LogPop=1.2372 SI=17.4858 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3096 NDCG=0.1857 COV=0.5829 LogPop=1.0425 SI=17.7667 (sampled(1pos+neg))
+Epoch 62 | loss=0.099504
+VAL metrics:
+  K=10: P=0.0253 R=0.2529 NDCG=0.1714 COV=0.3585 LogPop=1.2368 SI=17.4864 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3096 NDCG=0.1857 COV=0.5831 LogPop=1.0424 SI=17.7668 (sampled(1pos+neg))
+Epoch 63 | loss=0.098055
+VAL metrics:
+  K=10: P=0.0253 R=0.2528 NDCG=0.1713 COV=0.3588 LogPop=1.2363 SI=17.4871 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3098 NDCG=0.1857 COV=0.5835 LogPop=1.0422 SI=17.7671 (sampled(1pos+neg))
+Epoch 64 | loss=0.094949
+VAL metrics:
+  K=10: P=0.0253 R=0.2530 NDCG=0.1713 COV=0.3591 LogPop=1.2359 SI=17.4876 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3094 NDCG=0.1855 COV=0.5841 LogPop=1.0419 SI=17.7674 (sampled(1pos+neg))
+Epoch 65 | loss=0.092978
+VAL metrics:
+  K=10: P=0.0253 R=0.2525 NDCG=0.1710 COV=0.3594 LogPop=1.2356 SI=17.4881 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3095 NDCG=0.1853 COV=0.5843 LogPop=1.0419 SI=17.7675 (sampled(1pos+neg))
+Epoch 66 | loss=0.090478
+VAL metrics:
+  K=10: P=0.0252 R=0.2519 NDCG=0.1707 COV=0.3597 LogPop=1.2350 SI=17.4889 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3091 NDCG=0.1852 COV=0.5846 LogPop=1.0418 SI=17.7677 (sampled(1pos+neg))
+Epoch 67 | loss=0.088522
+VAL metrics:
+  K=10: P=0.0252 R=0.2520 NDCG=0.1706 COV=0.3599 LogPop=1.2347 SI=17.4894 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3094 NDCG=0.1851 COV=0.5851 LogPop=1.0416 SI=17.7679 (sampled(1pos+neg))
+Epoch 68 | loss=0.087016
+VAL metrics:
+  K=10: P=0.0252 R=0.2520 NDCG=0.1705 COV=0.3605 LogPop=1.2343 SI=17.4899 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3092 NDCG=0.1849 COV=0.5857 LogPop=1.0415 SI=17.7681 (sampled(1pos+neg))
+Epoch 69 | loss=0.084061
+VAL metrics:
+  K=10: P=0.0252 R=0.2516 NDCG=0.1703 COV=0.3610 LogPop=1.2336 SI=17.4909 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3089 NDCG=0.1847 COV=0.5860 LogPop=1.0413 SI=17.7683 (sampled(1pos+neg))
+Epoch 70 | loss=0.083049
+VAL metrics:
+  K=10: P=0.0251 R=0.2509 NDCG=0.1701 COV=0.3614 LogPop=1.2329 SI=17.4920 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3089 NDCG=0.1847 COV=0.5862 LogPop=1.0411 SI=17.7687 (sampled(1pos+neg))
+Epoch 71 | loss=0.080302
+VAL metrics:
+  K=10: P=0.0251 R=0.2514 NDCG=0.1702 COV=0.3620 LogPop=1.2324 SI=17.4926 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3092 NDCG=0.1847 COV=0.5864 LogPop=1.0409 SI=17.7689 (sampled(1pos+neg))
+Epoch 72 | loss=0.079890
+VAL metrics:
+  K=10: P=0.0251 R=0.2514 NDCG=0.1700 COV=0.3622 LogPop=1.2321 SI=17.4931 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3086 NDCG=0.1844 COV=0.5865 LogPop=1.0408 SI=17.7690 (sampled(1pos+neg))
+Epoch 73 | loss=0.077903
+VAL metrics:
+  K=10: P=0.0251 R=0.2509 NDCG=0.1699 COV=0.3626 LogPop=1.2316 SI=17.4939 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3086 NDCG=0.1845 COV=0.5869 LogPop=1.0406 SI=17.7693 (sampled(1pos+neg))
+Epoch 74 | loss=0.075153
+VAL metrics:
+  K=10: P=0.0250 R=0.2502 NDCG=0.1696 COV=0.3630 LogPop=1.2310 SI=17.4947 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3084 NDCG=0.1843 COV=0.5872 LogPop=1.0404 SI=17.7696 (sampled(1pos+neg))
+Epoch 75 | loss=0.074732
+VAL metrics:
+  K=10: P=0.0250 R=0.2501 NDCG=0.1695 COV=0.3633 LogPop=1.2304 SI=17.4956 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3083 NDCG=0.1842 COV=0.5876 LogPop=1.0403 SI=17.7699 (sampled(1pos+neg))
+Epoch 76 | loss=0.074107
+VAL metrics:
+  K=10: P=0.0250 R=0.2500 NDCG=0.1694 COV=0.3636 LogPop=1.2299 SI=17.4963 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3082 NDCG=0.1840 COV=0.5877 LogPop=1.0400 SI=17.7702 (sampled(1pos+neg))
+Epoch 77 | loss=0.071024
+VAL metrics:
+  K=10: P=0.0250 R=0.2498 NDCG=0.1693 COV=0.3638 LogPop=1.2294 SI=17.4970 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3081 NDCG=0.1840 COV=0.5881 LogPop=1.0399 SI=17.7704 (sampled(1pos+neg))
+Epoch 78 | loss=0.069864
+VAL metrics:
+  K=10: P=0.0250 R=0.2498 NDCG=0.1692 COV=0.3642 LogPop=1.2290 SI=17.4975 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3080 NDCG=0.1838 COV=0.5884 LogPop=1.0398 SI=17.7706 (sampled(1pos+neg))
+Epoch 79 | loss=0.068158
+VAL metrics:
+  K=10: P=0.0250 R=0.2496 NDCG=0.1689 COV=0.3645 LogPop=1.2287 SI=17.4981 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3080 NDCG=0.1837 COV=0.5885 LogPop=1.0396 SI=17.7708 (sampled(1pos+neg))
+Epoch 80 | loss=0.067604
+VAL metrics:
+  K=10: P=0.0249 R=0.2493 NDCG=0.1688 COV=0.3649 LogPop=1.2282 SI=17.4987 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3075 NDCG=0.1835 COV=0.5889 LogPop=1.0393 SI=17.7712 (sampled(1pos+neg))
+Epoch 81 | loss=0.066147
+VAL metrics:
+  K=10: P=0.0249 R=0.2493 NDCG=0.1687 COV=0.3652 LogPop=1.2276 SI=17.4997 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3074 NDCG=0.1834 COV=0.5891 LogPop=1.0392 SI=17.7714 (sampled(1pos+neg))
+Epoch 82 | loss=0.065210
+VAL metrics:
+  K=10: P=0.0249 R=0.2492 NDCG=0.1686 COV=0.3656 LogPop=1.2271 SI=17.5003 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3074 NDCG=0.1833 COV=0.5895 LogPop=1.0390 SI=17.7717 (sampled(1pos+neg))
+Epoch 83 | loss=0.063980
+VAL metrics:
+  K=10: P=0.0249 R=0.2489 NDCG=0.1685 COV=0.3660 LogPop=1.2266 SI=17.5011 (sampled(1pos+neg))
+  K=20: P=0.0154 R=0.3073 NDCG=0.1832 COV=0.5899 LogPop=1.0388 SI=17.7720 (sampled(1pos+neg))
+Epoch 84 | loss=0.061545
+VAL metrics:
+  K=10: P=0.0249 R=0.2486 NDCG=0.1683 COV=0.3663 LogPop=1.2262 SI=17.5017 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3069 NDCG=0.1830 COV=0.5901 LogPop=1.0386 SI=17.7722 (sampled(1pos+neg))
+Epoch 85 | loss=0.061366
+VAL metrics:
+  K=10: P=0.0249 R=0.2490 NDCG=0.1684 COV=0.3666 LogPop=1.2258 SI=17.5022 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3069 NDCG=0.1830 COV=0.5905 LogPop=1.0385 SI=17.7725 (sampled(1pos+neg))
+Epoch 86 | loss=0.060896
+VAL metrics:
+  K=10: P=0.0249 R=0.2488 NDCG=0.1682 COV=0.3669 LogPop=1.2255 SI=17.5026 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3069 NDCG=0.1828 COV=0.5909 LogPop=1.0383 SI=17.7727 (sampled(1pos+neg))
+Epoch 87 | loss=0.058911
+VAL metrics:
+  K=10: P=0.0248 R=0.2484 NDCG=0.1679 COV=0.3671 LogPop=1.2250 SI=17.5033 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3064 NDCG=0.1825 COV=0.5911 LogPop=1.0380 SI=17.7731 (sampled(1pos+neg))
+Epoch 88 | loss=0.057993
+VAL metrics:
+  K=10: P=0.0249 R=0.2486 NDCG=0.1679 COV=0.3673 LogPop=1.2247 SI=17.5037 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3063 NDCG=0.1824 COV=0.5914 LogPop=1.0378 SI=17.7734 (sampled(1pos+neg))
+Epoch 89 | loss=0.056778
+VAL metrics:
+  K=10: P=0.0248 R=0.2480 NDCG=0.1677 COV=0.3678 LogPop=1.2243 SI=17.5043 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3060 NDCG=0.1824 COV=0.5917 LogPop=1.0377 SI=17.7736 (sampled(1pos+neg))
+Epoch 90 | loss=0.054950
+VAL metrics:
+  K=10: P=0.0248 R=0.2479 NDCG=0.1676 COV=0.3682 LogPop=1.2238 SI=17.5050 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3058 NDCG=0.1822 COV=0.5919 LogPop=1.0376 SI=17.7737 (sampled(1pos+neg))
+Epoch 91 | loss=0.054271
+VAL metrics:
+  K=10: P=0.0248 R=0.2479 NDCG=0.1676 COV=0.3686 LogPop=1.2234 SI=17.5057 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3058 NDCG=0.1821 COV=0.5921 LogPop=1.0374 SI=17.7740 (sampled(1pos+neg))
+Epoch 92 | loss=0.054491
+VAL metrics:
+  K=10: P=0.0247 R=0.2474 NDCG=0.1673 COV=0.3689 LogPop=1.2228 SI=17.5065 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3052 NDCG=0.1819 COV=0.5923 LogPop=1.0373 SI=17.7741 (sampled(1pos+neg))
+Epoch 93 | loss=0.052992
+VAL metrics:
+  K=10: P=0.0247 R=0.2472 NDCG=0.1672 COV=0.3692 LogPop=1.2221 SI=17.5075 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3049 NDCG=0.1817 COV=0.5924 LogPop=1.0372 SI=17.7743 (sampled(1pos+neg))
+Epoch 94 | loss=0.052610
+VAL metrics:
+  K=10: P=0.0247 R=0.2472 NDCG=0.1671 COV=0.3694 LogPop=1.2216 SI=17.5082 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3048 NDCG=0.1816 COV=0.5928 LogPop=1.0369 SI=17.7747 (sampled(1pos+neg))
+Epoch 95 | loss=0.050247
+VAL metrics:
+  K=10: P=0.0247 R=0.2470 NDCG=0.1669 COV=0.3697 LogPop=1.2213 SI=17.5087 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3050 NDCG=0.1815 COV=0.5930 LogPop=1.0368 SI=17.7749 (sampled(1pos+neg))
+Epoch 96 | loss=0.049475
+VAL metrics:
+  K=10: P=0.0247 R=0.2469 NDCG=0.1668 COV=0.3700 LogPop=1.2208 SI=17.5093 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3050 NDCG=0.1814 COV=0.5934 LogPop=1.0367 SI=17.7750 (sampled(1pos+neg))
+Epoch 97 | loss=0.051160
+VAL metrics:
+  K=10: P=0.0247 R=0.2469 NDCG=0.1667 COV=0.3703 LogPop=1.2204 SI=17.5100 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3050 NDCG=0.1813 COV=0.5937 LogPop=1.0365 SI=17.7753 (sampled(1pos+neg))
+Epoch 98 | loss=0.048934
+VAL metrics:
+  K=10: P=0.0247 R=0.2467 NDCG=0.1665 COV=0.3705 LogPop=1.2199 SI=17.5106 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3049 NDCG=0.1811 COV=0.5940 LogPop=1.0363 SI=17.7756 (sampled(1pos+neg))
+Epoch 99 | loss=0.048853
+VAL metrics:
+  K=10: P=0.0247 R=0.2467 NDCG=0.1664 COV=0.3708 LogPop=1.2194 SI=17.5115 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3046 NDCG=0.1810 COV=0.5942 LogPop=1.0361 SI=17.7759 (sampled(1pos+neg))
+Epoch 100 | loss=0.047687
+VAL metrics:
+  K=10: P=0.0246 R=0.2465 NDCG=0.1664 COV=0.3711 LogPop=1.2189 SI=17.5121 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3046 NDCG=0.1810 COV=0.5946 LogPop=1.0359 SI=17.7762 (sampled(1pos+neg))
+Epoch 101 | loss=0.046433
+VAL metrics:
+  K=10: P=0.0246 R=0.2464 NDCG=0.1663 COV=0.3713 LogPop=1.2186 SI=17.5126 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3048 NDCG=0.1810 COV=0.5950 LogPop=1.0357 SI=17.7765 (sampled(1pos+neg))
+Epoch 102 | loss=0.046691
+VAL metrics:
+  K=10: P=0.0246 R=0.2463 NDCG=0.1661 COV=0.3716 LogPop=1.2180 SI=17.5134 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3046 NDCG=0.1808 COV=0.5952 LogPop=1.0355 SI=17.7768 (sampled(1pos+neg))
+Epoch 103 | loss=0.046296
+VAL metrics:
+  K=10: P=0.0246 R=0.2458 NDCG=0.1659 COV=0.3719 LogPop=1.2175 SI=17.5141 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3046 NDCG=0.1807 COV=0.5956 LogPop=1.0352 SI=17.7771 (sampled(1pos+neg))
+Epoch 104 | loss=0.045066
+VAL metrics:
+  K=10: P=0.0246 R=0.2459 NDCG=0.1658 COV=0.3722 LogPop=1.2172 SI=17.5146 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3044 NDCG=0.1805 COV=0.5960 LogPop=1.0351 SI=17.7774 (sampled(1pos+neg))
+Epoch 105 | loss=0.044189
+VAL metrics:
+  K=10: P=0.0246 R=0.2459 NDCG=0.1657 COV=0.3724 LogPop=1.2169 SI=17.5151 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3045 NDCG=0.1805 COV=0.5962 LogPop=1.0349 SI=17.7776 (sampled(1pos+neg))
+Epoch 106 | loss=0.043740
+VAL metrics:
+  K=10: P=0.0246 R=0.2459 NDCG=0.1657 COV=0.3727 LogPop=1.2165 SI=17.5157 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3050 NDCG=0.1805 COV=0.5964 LogPop=1.0348 SI=17.7778 (sampled(1pos+neg))
+Epoch 107 | loss=0.042802
+VAL metrics:
+  K=10: P=0.0245 R=0.2455 NDCG=0.1655 COV=0.3731 LogPop=1.2159 SI=17.5165 (sampled(1pos+neg))
+  K=20: P=0.0153 R=0.3050 NDCG=0.1805 COV=0.5966 LogPop=1.0346 SI=17.7781 (sampled(1pos+neg))
+Epoch 108 | loss=0.042405
+VAL metrics:
+  K=10: P=0.0246 R=0.2456 NDCG=0.1655 COV=0.3733 LogPop=1.2153 SI=17.5174 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3049 NDCG=0.1804 COV=0.5968 LogPop=1.0343 SI=17.7785 (sampled(1pos+neg))
+Epoch 109 | loss=0.041739
+VAL metrics:
+  K=10: P=0.0245 R=0.2455 NDCG=0.1654 COV=0.3738 LogPop=1.2148 SI=17.5180 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3041 NDCG=0.1802 COV=0.5970 LogPop=1.0341 SI=17.7788 (sampled(1pos+neg))
+Epoch 110 | loss=0.041249
+VAL metrics:
+  K=10: P=0.0245 R=0.2455 NDCG=0.1653 COV=0.3741 LogPop=1.2142 SI=17.5189 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3037 NDCG=0.1800 COV=0.5975 LogPop=1.0339 SI=17.7790 (sampled(1pos+neg))
+Epoch 111 | loss=0.042056
+VAL metrics:
+  K=10: P=0.0246 R=0.2457 NDCG=0.1653 COV=0.3746 LogPop=1.2137 SI=17.5197 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3036 NDCG=0.1798 COV=0.5977 LogPop=1.0337 SI=17.7793 (sampled(1pos+neg))
+Epoch 112 | loss=0.039969
+VAL metrics:
+  K=10: P=0.0245 R=0.2454 NDCG=0.1650 COV=0.3749 LogPop=1.2131 SI=17.5205 (sampled(1pos+neg))
+  K=20: P=0.0152 R=0.3034 NDCG=0.1796 COV=0.5980 LogPop=1.0335 SI=17.7796 (sampled(1pos+neg))
+Epoch 113 | loss=0.039468
+VAL metrics:
+  K=10: P=0.0245 R=0.2453 NDCG=0.1649 COV=0.3752 LogPop=1.2126 SI=17.5212 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3028 NDCG=0.1794 COV=0.5982 LogPop=1.0333 SI=17.7799 (sampled(1pos+neg))
+Epoch 114 | loss=0.039637
+VAL metrics:
+  K=10: P=0.0245 R=0.2452 NDCG=0.1648 COV=0.3754 LogPop=1.2121 SI=17.5219 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3030 NDCG=0.1794 COV=0.5985 LogPop=1.0332 SI=17.7801 (sampled(1pos+neg))
+Epoch 115 | loss=0.039308
+VAL metrics:
+  K=10: P=0.0245 R=0.2450 NDCG=0.1647 COV=0.3757 LogPop=1.2118 SI=17.5224 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3026 NDCG=0.1792 COV=0.5988 LogPop=1.0330 SI=17.7804 (sampled(1pos+neg))
+Epoch 116 | loss=0.038960
+VAL metrics:
+  K=10: P=0.0245 R=0.2447 NDCG=0.1646 COV=0.3759 LogPop=1.2113 SI=17.5231 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3027 NDCG=0.1792 COV=0.5991 LogPop=1.0327 SI=17.7808 (sampled(1pos+neg))
+Epoch 117 | loss=0.037866
+VAL metrics:
+  K=10: P=0.0244 R=0.2445 NDCG=0.1646 COV=0.3761 LogPop=1.2110 SI=17.5236 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3022 NDCG=0.1791 COV=0.5993 LogPop=1.0325 SI=17.7811 (sampled(1pos+neg))
+Epoch 118 | loss=0.038145
+VAL metrics:
+  K=10: P=0.0244 R=0.2441 NDCG=0.1644 COV=0.3764 LogPop=1.2105 SI=17.5243 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3020 NDCG=0.1790 COV=0.5995 LogPop=1.0323 SI=17.7813 (sampled(1pos+neg))
+Epoch 119 | loss=0.037344
+VAL metrics:
+  K=10: P=0.0244 R=0.2440 NDCG=0.1643 COV=0.3767 LogPop=1.2100 SI=17.5250 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3015 NDCG=0.1787 COV=0.5996 LogPop=1.0321 SI=17.7816 (sampled(1pos+neg))
+Epoch 120 | loss=0.036753
+VAL metrics:
+  K=10: P=0.0244 R=0.2439 NDCG=0.1642 COV=0.3769 LogPop=1.2096 SI=17.5256 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3015 NDCG=0.1788 COV=0.5998 LogPop=1.0319 SI=17.7819 (sampled(1pos+neg))
+Epoch 121 | loss=0.036676
+VAL metrics:
+  K=10: P=0.0244 R=0.2440 NDCG=0.1642 COV=0.3772 LogPop=1.2090 SI=17.5265 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3018 NDCG=0.1787 COV=0.6000 LogPop=1.0317 SI=17.7822 (sampled(1pos+neg))
+Epoch 122 | loss=0.035681
+VAL metrics:
+  K=10: P=0.0244 R=0.2438 NDCG=0.1641 COV=0.3774 LogPop=1.2086 SI=17.5270 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3016 NDCG=0.1787 COV=0.6004 LogPop=1.0315 SI=17.7825 (sampled(1pos+neg))
+Epoch 123 | loss=0.035411
+VAL metrics:
+  K=10: P=0.0244 R=0.2437 NDCG=0.1640 COV=0.3778 LogPop=1.2082 SI=17.5276 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3012 NDCG=0.1785 COV=0.6008 LogPop=1.0313 SI=17.7829 (sampled(1pos+neg))
+Epoch 124 | loss=0.034873
+VAL metrics:
+  K=10: P=0.0243 R=0.2434 NDCG=0.1639 COV=0.3780 LogPop=1.2076 SI=17.5284 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3012 NDCG=0.1784 COV=0.6009 LogPop=1.0311 SI=17.7831 (sampled(1pos+neg))
+Epoch 125 | loss=0.034469
+VAL metrics:
+  K=10: P=0.0243 R=0.2432 NDCG=0.1638 COV=0.3781 LogPop=1.2072 SI=17.5291 (sampled(1pos+neg))
+  K=20: P=0.0151 R=0.3011 NDCG=0.1783 COV=0.6012 LogPop=1.0309 SI=17.7834 (sampled(1pos+neg))
+Epoch 126 | loss=0.034656
+VAL metrics:
+  K=10: P=0.0243 R=0.2431 NDCG=0.1635 COV=0.3784 LogPop=1.2067 SI=17.5297 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3009 NDCG=0.1781 COV=0.6013 LogPop=1.0306 SI=17.7837 (sampled(1pos+neg))
+Epoch 127 | loss=0.033508
+VAL metrics:
+  K=10: P=0.0243 R=0.2427 NDCG=0.1634 COV=0.3787 LogPop=1.2061 SI=17.5306 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3009 NDCG=0.1780 COV=0.6014 LogPop=1.0304 SI=17.7840 (sampled(1pos+neg))
+Epoch 128 | loss=0.033533
+VAL metrics:
+  K=10: P=0.0243 R=0.2427 NDCG=0.1633 COV=0.3789 LogPop=1.2057 SI=17.5312 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3008 NDCG=0.1779 COV=0.6017 LogPop=1.0302 SI=17.7843 (sampled(1pos+neg))
+Epoch 129 | loss=0.032589
+VAL metrics:
+  K=10: P=0.0242 R=0.2424 NDCG=0.1631 COV=0.3792 LogPop=1.2050 SI=17.5322 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3006 NDCG=0.1778 COV=0.6018 LogPop=1.0300 SI=17.7847 (sampled(1pos+neg))
+Epoch 130 | loss=0.031035
+VAL metrics:
+  K=10: P=0.0242 R=0.2423 NDCG=0.1630 COV=0.3794 LogPop=1.2045 SI=17.5330 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3001 NDCG=0.1776 COV=0.6021 LogPop=1.0298 SI=17.7849 (sampled(1pos+neg))
+Epoch 131 | loss=0.031593
+VAL metrics:
+  K=10: P=0.0242 R=0.2421 NDCG=0.1628 COV=0.3795 LogPop=1.2040 SI=17.5337 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3002 NDCG=0.1774 COV=0.6023 LogPop=1.0296 SI=17.7852 (sampled(1pos+neg))
+Epoch 132 | loss=0.031059
+VAL metrics:
+  K=10: P=0.0242 R=0.2419 NDCG=0.1627 COV=0.3798 LogPop=1.2033 SI=17.5346 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2998 NDCG=0.1773 COV=0.6026 LogPop=1.0295 SI=17.7854 (sampled(1pos+neg))
+Epoch 133 | loss=0.032402
+VAL metrics:
+  K=10: P=0.0241 R=0.2413 NDCG=0.1624 COV=0.3801 LogPop=1.2029 SI=17.5353 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2998 NDCG=0.1772 COV=0.6028 LogPop=1.0293 SI=17.7857 (sampled(1pos+neg))
+Epoch 134 | loss=0.030898
+VAL metrics:
+  K=10: P=0.0241 R=0.2411 NDCG=0.1623 COV=0.3804 LogPop=1.2024 SI=17.5359 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3000 NDCG=0.1771 COV=0.6030 LogPop=1.0291 SI=17.7859 (sampled(1pos+neg))
+Epoch 135 | loss=0.029983
+VAL metrics:
+  K=10: P=0.0241 R=0.2409 NDCG=0.1621 COV=0.3807 LogPop=1.2020 SI=17.5365 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2999 NDCG=0.1770 COV=0.6032 LogPop=1.0290 SI=17.7861 (sampled(1pos+neg))
+Epoch 136 | loss=0.029916
+VAL metrics:
+  K=10: P=0.0241 R=0.2408 NDCG=0.1621 COV=0.3807 LogPop=1.2016 SI=17.5370 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.3000 NDCG=0.1769 COV=0.6032 LogPop=1.0288 SI=17.7864 (sampled(1pos+neg))
+Epoch 137 | loss=0.030771
+VAL metrics:
+  K=10: P=0.0241 R=0.2408 NDCG=0.1620 COV=0.3810 LogPop=1.2011 SI=17.5378 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2996 NDCG=0.1768 COV=0.6035 LogPop=1.0285 SI=17.7868 (sampled(1pos+neg))
+Epoch 138 | loss=0.030511
+VAL metrics:
+  K=10: P=0.0240 R=0.2403 NDCG=0.1618 COV=0.3812 LogPop=1.2007 SI=17.5383 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2993 NDCG=0.1766 COV=0.6036 LogPop=1.0284 SI=17.7870 (sampled(1pos+neg))
+Epoch 139 | loss=0.029605
+VAL metrics:
+  K=10: P=0.0240 R=0.2403 NDCG=0.1616 COV=0.3814 LogPop=1.2003 SI=17.5390 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2992 NDCG=0.1765 COV=0.6039 LogPop=1.0283 SI=17.7872 (sampled(1pos+neg))
+Epoch 140 | loss=0.029930
+VAL metrics:
+  K=10: P=0.0240 R=0.2401 NDCG=0.1615 COV=0.3817 LogPop=1.1998 SI=17.5397 (sampled(1pos+neg))
+  K=20: P=0.0150 R=0.2991 NDCG=0.1764 COV=0.6040 LogPop=1.0280 SI=17.7875 (sampled(1pos+neg))
+Epoch 141 | loss=0.029412
+VAL metrics:
+  K=10: P=0.0240 R=0.2399 NDCG=0.1615 COV=0.3819 LogPop=1.1994 SI=17.5402 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2987 NDCG=0.1763 COV=0.6042 LogPop=1.0278 SI=17.7879 (sampled(1pos+neg))
+Epoch 142 | loss=0.028911
+VAL metrics:
+  K=10: P=0.0240 R=0.2397 NDCG=0.1614 COV=0.3822 LogPop=1.1989 SI=17.5409 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2984 NDCG=0.1762 COV=0.6044 LogPop=1.0276 SI=17.7881 (sampled(1pos+neg))
+Epoch 143 | loss=0.028781
+VAL metrics:
+  K=10: P=0.0240 R=0.2397 NDCG=0.1612 COV=0.3823 LogPop=1.1985 SI=17.5416 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2983 NDCG=0.1760 COV=0.6046 LogPop=1.0275 SI=17.7883 (sampled(1pos+neg))
+Epoch 144 | loss=0.029204
+VAL metrics:
+  K=10: P=0.0240 R=0.2396 NDCG=0.1612 COV=0.3827 LogPop=1.1982 SI=17.5421 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2984 NDCG=0.1760 COV=0.6046 LogPop=1.0274 SI=17.7885 (sampled(1pos+neg))
+Epoch 145 | loss=0.028463
+VAL metrics:
+  K=10: P=0.0240 R=0.2395 NDCG=0.1611 COV=0.3829 LogPop=1.1977 SI=17.5427 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2985 NDCG=0.1759 COV=0.6046 LogPop=1.0271 SI=17.7888 (sampled(1pos+neg))
+Epoch 146 | loss=0.027431
+VAL metrics:
+  K=10: P=0.0239 R=0.2393 NDCG=0.1609 COV=0.3831 LogPop=1.1972 SI=17.5435 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2982 NDCG=0.1757 COV=0.6047 LogPop=1.0268 SI=17.7893 (sampled(1pos+neg))
+Epoch 147 | loss=0.027156
+VAL metrics:
+  K=10: P=0.0239 R=0.2390 NDCG=0.1606 COV=0.3836 LogPop=1.1966 SI=17.5443 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2979 NDCG=0.1754 COV=0.6050 LogPop=1.0267 SI=17.7895 (sampled(1pos+neg))
+Epoch 148 | loss=0.026445
+VAL metrics:
+  K=10: P=0.0239 R=0.2389 NDCG=0.1605 COV=0.3837 LogPop=1.1961 SI=17.5450 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2978 NDCG=0.1754 COV=0.6051 LogPop=1.0265 SI=17.7898 (sampled(1pos+neg))
+Epoch 149 | loss=0.027248
+VAL metrics:
+  K=10: P=0.0239 R=0.2390 NDCG=0.1605 COV=0.3840 LogPop=1.1959 SI=17.5454 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2977 NDCG=0.1753 COV=0.6054 LogPop=1.0263 SI=17.7900 (sampled(1pos+neg))
+Epoch 150 | loss=0.026278
+VAL metrics:
+  K=10: P=0.0239 R=0.2386 NDCG=0.1603 COV=0.3842 LogPop=1.1953 SI=17.5462 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2980 NDCG=0.1753 COV=0.6056 LogPop=1.0262 SI=17.7902 (sampled(1pos+neg))
+Epoch 151 | loss=0.027364
+VAL metrics:
+  K=10: P=0.0238 R=0.2383 NDCG=0.1602 COV=0.3844 LogPop=1.1947 SI=17.5470 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2982 NDCG=0.1752 COV=0.6058 LogPop=1.0260 SI=17.7904 (sampled(1pos+neg))
+Epoch 152 | loss=0.026041
+VAL metrics:
+  K=10: P=0.0238 R=0.2383 NDCG=0.1601 COV=0.3846 LogPop=1.1943 SI=17.5476 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2980 NDCG=0.1751 COV=0.6060 LogPop=1.0258 SI=17.7907 (sampled(1pos+neg))
+Epoch 153 | loss=0.026106
+VAL metrics:
+  K=10: P=0.0238 R=0.2380 NDCG=0.1599 COV=0.3848 LogPop=1.1940 SI=17.5480 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2980 NDCG=0.1751 COV=0.6060 LogPop=1.0256 SI=17.7911 (sampled(1pos+neg))
+Epoch 154 | loss=0.025119
+VAL metrics:
+  K=10: P=0.0238 R=0.2377 NDCG=0.1598 COV=0.3848 LogPop=1.1936 SI=17.5487 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2976 NDCG=0.1749 COV=0.6060 LogPop=1.0254 SI=17.7913 (sampled(1pos+neg))
+Epoch 155 | loss=0.025241
+VAL metrics:
+  K=10: P=0.0238 R=0.2376 NDCG=0.1596 COV=0.3851 LogPop=1.1932 SI=17.5492 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2972 NDCG=0.1747 COV=0.6063 LogPop=1.0252 SI=17.7916 (sampled(1pos+neg))
+Epoch 156 | loss=0.024816
+VAL metrics:
+  K=10: P=0.0238 R=0.2377 NDCG=0.1596 COV=0.3853 LogPop=1.1930 SI=17.5495 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2972 NDCG=0.1746 COV=0.6065 LogPop=1.0251 SI=17.7917 (sampled(1pos+neg))
+Epoch 157 | loss=0.024562
+VAL metrics:
+  K=10: P=0.0238 R=0.2379 NDCG=0.1596 COV=0.3856 LogPop=1.1925 SI=17.5502 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2974 NDCG=0.1745 COV=0.6068 LogPop=1.0249 SI=17.7920 (sampled(1pos+neg))
+Epoch 158 | loss=0.024271
+VAL metrics:
+  K=10: P=0.0238 R=0.2377 NDCG=0.1594 COV=0.3858 LogPop=1.1920 SI=17.5509 (sampled(1pos+neg))
+  K=20: P=0.0149 R=0.2972 NDCG=0.1744 COV=0.6069 LogPop=1.0248 SI=17.7921 (sampled(1pos+neg))
+Epoch 159 | loss=0.025333
+VAL metrics:
+  K=10: P=0.0238 R=0.2377 NDCG=0.1593 COV=0.3862 LogPop=1.1916 SI=17.5515 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2968 NDCG=0.1742 COV=0.6071 LogPop=1.0247 SI=17.7923 (sampled(1pos+neg))
+Epoch 160 | loss=0.024044
+VAL metrics:
+  K=10: P=0.0238 R=0.2376 NDCG=0.1593 COV=0.3864 LogPop=1.1913 SI=17.5520 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2967 NDCG=0.1742 COV=0.6073 LogPop=1.0245 SI=17.7926 (sampled(1pos+neg))
+Epoch 161 | loss=0.023507
+VAL metrics:
+  K=10: P=0.0238 R=0.2376 NDCG=0.1592 COV=0.3865 LogPop=1.1907 SI=17.5528 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2963 NDCG=0.1740 COV=0.6076 LogPop=1.0243 SI=17.7929 (sampled(1pos+neg))
+Epoch 162 | loss=0.024528
+VAL metrics:
+  K=10: P=0.0238 R=0.2375 NDCG=0.1592 COV=0.3868 LogPop=1.1904 SI=17.5532 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2961 NDCG=0.1739 COV=0.6077 LogPop=1.0241 SI=17.7932 (sampled(1pos+neg))
+Epoch 163 | loss=0.024625
+VAL metrics:
+  K=10: P=0.0237 R=0.2374 NDCG=0.1590 COV=0.3869 LogPop=1.1900 SI=17.5538 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2959 NDCG=0.1738 COV=0.6077 LogPop=1.0239 SI=17.7935 (sampled(1pos+neg))
+Epoch 164 | loss=0.022894
+VAL metrics:
+  K=10: P=0.0237 R=0.2372 NDCG=0.1590 COV=0.3872 LogPop=1.1895 SI=17.5545 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2961 NDCG=0.1738 COV=0.6079 LogPop=1.0237 SI=17.7938 (sampled(1pos+neg))
+Epoch 165 | loss=0.023440
+VAL metrics:
+  K=10: P=0.0237 R=0.2372 NDCG=0.1589 COV=0.3876 LogPop=1.1890 SI=17.5553 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2962 NDCG=0.1738 COV=0.6080 LogPop=1.0235 SI=17.7941 (sampled(1pos+neg))
+Epoch 166 | loss=0.023320
+VAL metrics:
+  K=10: P=0.0237 R=0.2369 NDCG=0.1587 COV=0.3878 LogPop=1.1886 SI=17.5559 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2962 NDCG=0.1736 COV=0.6082 LogPop=1.0233 SI=17.7944 (sampled(1pos+neg))
+Epoch 167 | loss=0.023393
+VAL metrics:
+  K=10: P=0.0237 R=0.2368 NDCG=0.1586 COV=0.3880 LogPop=1.1881 SI=17.5566 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2960 NDCG=0.1735 COV=0.6083 LogPop=1.0231 SI=17.7946 (sampled(1pos+neg))
+Epoch 168 | loss=0.021567
+VAL metrics:
+  K=10: P=0.0237 R=0.2367 NDCG=0.1584 COV=0.3881 LogPop=1.1878 SI=17.5570 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2963 NDCG=0.1734 COV=0.6085 LogPop=1.0230 SI=17.7948 (sampled(1pos+neg))
+Epoch 169 | loss=0.023144
+VAL metrics:
+  K=10: P=0.0237 R=0.2365 NDCG=0.1583 COV=0.3883 LogPop=1.1872 SI=17.5578 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2959 NDCG=0.1732 COV=0.6087 LogPop=1.0227 SI=17.7952 (sampled(1pos+neg))
+Epoch 170 | loss=0.021757
+VAL metrics:
+  K=10: P=0.0236 R=0.2362 NDCG=0.1580 COV=0.3885 LogPop=1.1869 SI=17.5584 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2959 NDCG=0.1730 COV=0.6089 LogPop=1.0225 SI=17.7954 (sampled(1pos+neg))
+Epoch 171 | loss=0.021850
+VAL metrics:
+  K=10: P=0.0236 R=0.2361 NDCG=0.1579 COV=0.3888 LogPop=1.1865 SI=17.5589 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2959 NDCG=0.1729 COV=0.6092 LogPop=1.0224 SI=17.7956 (sampled(1pos+neg))
+Epoch 172 | loss=0.021733
+VAL metrics:
+  K=10: P=0.0236 R=0.2357 NDCG=0.1577 COV=0.3890 LogPop=1.1860 SI=17.5596 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2958 NDCG=0.1728 COV=0.6093 LogPop=1.0221 SI=17.7960 (sampled(1pos+neg))
+Epoch 173 | loss=0.021332
+VAL metrics:
+  K=10: P=0.0236 R=0.2355 NDCG=0.1576 COV=0.3892 LogPop=1.1856 SI=17.5601 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2956 NDCG=0.1727 COV=0.6093 LogPop=1.0220 SI=17.7962 (sampled(1pos+neg))
+Epoch 174 | loss=0.021717
+VAL metrics:
+  K=10: P=0.0235 R=0.2353 NDCG=0.1574 COV=0.3895 LogPop=1.1853 SI=17.5606 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2954 NDCG=0.1726 COV=0.6096 LogPop=1.0219 SI=17.7963 (sampled(1pos+neg))
+Epoch 175 | loss=0.020920
+VAL metrics:
+  K=10: P=0.0235 R=0.2349 NDCG=0.1573 COV=0.3896 LogPop=1.1849 SI=17.5611 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2953 NDCG=0.1725 COV=0.6098 LogPop=1.0217 SI=17.7966 (sampled(1pos+neg))
+Epoch 176 | loss=0.021528
+VAL metrics:
+  K=10: P=0.0235 R=0.2349 NDCG=0.1572 COV=0.3898 LogPop=1.1846 SI=17.5616 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2954 NDCG=0.1724 COV=0.6099 LogPop=1.0215 SI=17.7969 (sampled(1pos+neg))
+Epoch 177 | loss=0.021539
+VAL metrics:
+  K=10: P=0.0235 R=0.2348 NDCG=0.1571 COV=0.3900 LogPop=1.1841 SI=17.5623 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2951 NDCG=0.1723 COV=0.6100 LogPop=1.0214 SI=17.7971 (sampled(1pos+neg))
+Epoch 178 | loss=0.020542
+VAL metrics:
+  K=10: P=0.0234 R=0.2344 NDCG=0.1569 COV=0.3902 LogPop=1.1837 SI=17.5629 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2952 NDCG=0.1722 COV=0.6101 LogPop=1.0212 SI=17.7973 (sampled(1pos+neg))
+Epoch 179 | loss=0.020764
+VAL metrics:
+  K=10: P=0.0234 R=0.2341 NDCG=0.1568 COV=0.3904 LogPop=1.1834 SI=17.5634 (sampled(1pos+neg))
+  K=20: P=0.0148 R=0.2952 NDCG=0.1722 COV=0.6104 LogPop=1.0211 SI=17.7975 (sampled(1pos+neg))
+Epoch 180 | loss=0.021708
+VAL metrics:
+  K=10: P=0.0234 R=0.2342 NDCG=0.1568 COV=0.3907 LogPop=1.1830 SI=17.5640 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2949 NDCG=0.1721 COV=0.6105 LogPop=1.0209 SI=17.7977 (sampled(1pos+neg))
+Epoch 181 | loss=0.020986
+VAL metrics:
+  K=10: P=0.0234 R=0.2339 NDCG=0.1567 COV=0.3909 LogPop=1.1825 SI=17.5647 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2949 NDCG=0.1720 COV=0.6107 LogPop=1.0207 SI=17.7981 (sampled(1pos+neg))
+Epoch 182 | loss=0.019985
+VAL metrics:
+  K=10: P=0.0233 R=0.2335 NDCG=0.1565 COV=0.3912 LogPop=1.1820 SI=17.5654 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2949 NDCG=0.1719 COV=0.6108 LogPop=1.0206 SI=17.7983 (sampled(1pos+neg))
+Epoch 183 | loss=0.019974
+VAL metrics:
+  K=10: P=0.0233 R=0.2330 NDCG=0.1563 COV=0.3915 LogPop=1.1815 SI=17.5661 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2950 NDCG=0.1719 COV=0.6110 LogPop=1.0204 SI=17.7985 (sampled(1pos+neg))
+Epoch 184 | loss=0.019717
+VAL metrics:
+  K=10: P=0.0233 R=0.2331 NDCG=0.1562 COV=0.3917 LogPop=1.1810 SI=17.5667 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2949 NDCG=0.1718 COV=0.6110 LogPop=1.0202 SI=17.7988 (sampled(1pos+neg))
+Epoch 185 | loss=0.019549
+VAL metrics:
+  K=10: P=0.0233 R=0.2331 NDCG=0.1562 COV=0.3920 LogPop=1.1806 SI=17.5674 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2946 NDCG=0.1716 COV=0.6111 LogPop=1.0201 SI=17.7990 (sampled(1pos+neg))
+Epoch 186 | loss=0.020187
+VAL metrics:
+  K=10: P=0.0233 R=0.2329 NDCG=0.1561 COV=0.3922 LogPop=1.1802 SI=17.5679 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2940 NDCG=0.1715 COV=0.6113 LogPop=1.0198 SI=17.7993 (sampled(1pos+neg))
+Epoch 187 | loss=0.018973
+VAL metrics:
+  K=10: P=0.0233 R=0.2330 NDCG=0.1560 COV=0.3924 LogPop=1.1799 SI=17.5684 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2938 NDCG=0.1713 COV=0.6115 LogPop=1.0197 SI=17.7996 (sampled(1pos+neg))
+Epoch 188 | loss=0.019000
+VAL metrics:
+  K=10: P=0.0233 R=0.2333 NDCG=0.1560 COV=0.3926 LogPop=1.1795 SI=17.5690 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2939 NDCG=0.1712 COV=0.6116 LogPop=1.0196 SI=17.7997 (sampled(1pos+neg))
+Epoch 189 | loss=0.019321
+VAL metrics:
+  K=10: P=0.0233 R=0.2335 NDCG=0.1559 COV=0.3929 LogPop=1.1790 SI=17.5697 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2940 NDCG=0.1711 COV=0.6117 LogPop=1.0194 SI=17.8000 (sampled(1pos+neg))
+Epoch 190 | loss=0.018674
+VAL metrics:
+  K=10: P=0.0233 R=0.2331 NDCG=0.1557 COV=0.3931 LogPop=1.1786 SI=17.5703 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2936 NDCG=0.1710 COV=0.6119 LogPop=1.0191 SI=17.8003 (sampled(1pos+neg))
+Epoch 191 | loss=0.019403
+VAL metrics:
+  K=10: P=0.0233 R=0.2330 NDCG=0.1557 COV=0.3933 LogPop=1.1781 SI=17.5709 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2937 NDCG=0.1710 COV=0.6121 LogPop=1.0190 SI=17.8005 (sampled(1pos+neg))
+Epoch 192 | loss=0.018012
+VAL metrics:
+  K=10: P=0.0233 R=0.2327 NDCG=0.1556 COV=0.3935 LogPop=1.1778 SI=17.5715 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2934 NDCG=0.1708 COV=0.6122 LogPop=1.0188 SI=17.8009 (sampled(1pos+neg))
+Epoch 193 | loss=0.019059
+VAL metrics:
+  K=10: P=0.0233 R=0.2326 NDCG=0.1554 COV=0.3937 LogPop=1.1775 SI=17.5719 (sampled(1pos+neg))
+  K=20: P=0.0147 R=0.2933 NDCG=0.1707 COV=0.6123 LogPop=1.0186 SI=17.8011 (sampled(1pos+neg))
+Epoch 194 | loss=0.018993
+VAL metrics:
+  K=10: P=0.0233 R=0.2328 NDCG=0.1554 COV=0.3938 LogPop=1.1771 SI=17.5724 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2930 NDCG=0.1706 COV=0.6125 LogPop=1.0185 SI=17.8012 (sampled(1pos+neg))
+Epoch 195 | loss=0.018318
+VAL metrics:
+  K=10: P=0.0233 R=0.2328 NDCG=0.1554 COV=0.3939 LogPop=1.1769 SI=17.5727 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2926 NDCG=0.1704 COV=0.6126 LogPop=1.0183 SI=17.8015 (sampled(1pos+neg))
+Epoch 196 | loss=0.017882
+VAL metrics:
+  K=10: P=0.0232 R=0.2325 NDCG=0.1551 COV=0.3939 LogPop=1.1766 SI=17.5732 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2924 NDCG=0.1702 COV=0.6126 LogPop=1.0181 SI=17.8018 (sampled(1pos+neg))
+Epoch 197 | loss=0.019968
+VAL metrics:
+  K=10: P=0.0232 R=0.2323 NDCG=0.1550 COV=0.3941 LogPop=1.1761 SI=17.5738 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2923 NDCG=0.1700 COV=0.6128 LogPop=1.0179 SI=17.8021 (sampled(1pos+neg))
+Epoch 198 | loss=0.017787
+VAL metrics:
+  K=10: P=0.0232 R=0.2321 NDCG=0.1547 COV=0.3944 LogPop=1.1758 SI=17.5743 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2922 NDCG=0.1699 COV=0.6128 LogPop=1.0177 SI=17.8024 (sampled(1pos+neg))
+Epoch 199 | loss=0.018280
+VAL metrics:
+  K=10: P=0.0232 R=0.2321 NDCG=0.1547 COV=0.3945 LogPop=1.1754 SI=17.5749 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2921 NDCG=0.1698 COV=0.6129 LogPop=1.0175 SI=17.8027 (sampled(1pos+neg))
+Epoch 200 | loss=0.016712
+VAL metrics:
+  K=10: P=0.0232 R=0.2317 NDCG=0.1545 COV=0.3947 LogPop=1.1751 SI=17.5754 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2923 NDCG=0.1698 COV=0.6131 LogPop=1.0174 SI=17.8029 (sampled(1pos+neg))
+Epoch 201 | loss=0.017330
+VAL metrics:
+  K=10: P=0.0231 R=0.2314 NDCG=0.1543 COV=0.3949 LogPop=1.1746 SI=17.5760 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2919 NDCG=0.1696 COV=0.6133 LogPop=1.0172 SI=17.8032 (sampled(1pos+neg))
+Epoch 202 | loss=0.017850
+VAL metrics:
+  K=10: P=0.0231 R=0.2312 NDCG=0.1542 COV=0.3951 LogPop=1.1744 SI=17.5764 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2916 NDCG=0.1694 COV=0.6135 LogPop=1.0170 SI=17.8035 (sampled(1pos+neg))
+Epoch 203 | loss=0.017168
+VAL metrics:
+  K=10: P=0.0231 R=0.2310 NDCG=0.1541 COV=0.3952 LogPop=1.1739 SI=17.5771 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2916 NDCG=0.1694 COV=0.6136 LogPop=1.0169 SI=17.8036 (sampled(1pos+neg))
+Epoch 204 | loss=0.017275
+VAL metrics:
+  K=10: P=0.0231 R=0.2308 NDCG=0.1541 COV=0.3954 LogPop=1.1734 SI=17.5777 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2916 NDCG=0.1694 COV=0.6137 LogPop=1.0167 SI=17.8039 (sampled(1pos+neg))
+Epoch 205 | loss=0.016963
+VAL metrics:
+  K=10: P=0.0231 R=0.2308 NDCG=0.1540 COV=0.3955 LogPop=1.1732 SI=17.5781 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2918 NDCG=0.1693 COV=0.6138 LogPop=1.0166 SI=17.8040 (sampled(1pos+neg))
+Epoch 206 | loss=0.017374
+VAL metrics:
+  K=10: P=0.0231 R=0.2308 NDCG=0.1540 COV=0.3958 LogPop=1.1728 SI=17.5787 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2917 NDCG=0.1693 COV=0.6140 LogPop=1.0164 SI=17.8043 (sampled(1pos+neg))
+Epoch 207 | loss=0.016745
+VAL metrics:
+  K=10: P=0.0231 R=0.2306 NDCG=0.1538 COV=0.3960 LogPop=1.1724 SI=17.5792 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2919 NDCG=0.1693 COV=0.6142 LogPop=1.0163 SI=17.8044 (sampled(1pos+neg))
+Epoch 208 | loss=0.018325
+VAL metrics:
+  K=10: P=0.0230 R=0.2303 NDCG=0.1538 COV=0.3962 LogPop=1.1721 SI=17.5796 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2918 NDCG=0.1692 COV=0.6143 LogPop=1.0160 SI=17.8048 (sampled(1pos+neg))
+Epoch 209 | loss=0.016209
+VAL metrics:
+  K=10: P=0.0230 R=0.2301 NDCG=0.1536 COV=0.3963 LogPop=1.1717 SI=17.5802 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2915 NDCG=0.1690 COV=0.6144 LogPop=1.0158 SI=17.8051 (sampled(1pos+neg))
+Epoch 210 | loss=0.016681
+VAL metrics:
+  K=10: P=0.0230 R=0.2299 NDCG=0.1535 COV=0.3964 LogPop=1.1714 SI=17.5806 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2913 NDCG=0.1689 COV=0.6146 LogPop=1.0157 SI=17.8052 (sampled(1pos+neg))
+Epoch 211 | loss=0.016370
+VAL metrics:
+  K=10: P=0.0230 R=0.2300 NDCG=0.1536 COV=0.3967 LogPop=1.1710 SI=17.5813 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2913 NDCG=0.1690 COV=0.6146 LogPop=1.0156 SI=17.8054 (sampled(1pos+neg))
+Epoch 212 | loss=0.015504
+VAL metrics:
+  K=10: P=0.0230 R=0.2298 NDCG=0.1534 COV=0.3967 LogPop=1.1705 SI=17.5820 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2913 NDCG=0.1689 COV=0.6147 LogPop=1.0155 SI=17.8056 (sampled(1pos+neg))
+Epoch 213 | loss=0.016424
+VAL metrics:
+  K=10: P=0.0230 R=0.2298 NDCG=0.1534 COV=0.3969 LogPop=1.1702 SI=17.5824 (sampled(1pos+neg))
+  K=20: P=0.0146 R=0.2911 NDCG=0.1688 COV=0.6148 LogPop=1.0153 SI=17.8058 (sampled(1pos+neg))
+Epoch 214 | loss=0.016360
+VAL metrics:
+  K=10: P=0.0230 R=0.2298 NDCG=0.1533 COV=0.3971 LogPop=1.1700 SI=17.5828 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2910 NDCG=0.1686 COV=0.6149 LogPop=1.0152 SI=17.8060 (sampled(1pos+neg))
+Epoch 215 | loss=0.016325
+VAL metrics:
+  K=10: P=0.0230 R=0.2298 NDCG=0.1531 COV=0.3973 LogPop=1.1696 SI=17.5833 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2906 NDCG=0.1683 COV=0.6151 LogPop=1.0150 SI=17.8063 (sampled(1pos+neg))
+Epoch 216 | loss=0.016160
+VAL metrics:
+  K=10: P=0.0230 R=0.2296 NDCG=0.1530 COV=0.3975 LogPop=1.1693 SI=17.5838 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2906 NDCG=0.1683 COV=0.6153 LogPop=1.0149 SI=17.8065 (sampled(1pos+neg))
+Epoch 217 | loss=0.016293
+VAL metrics:
+  K=10: P=0.0230 R=0.2295 NDCG=0.1529 COV=0.3976 LogPop=1.1689 SI=17.5843 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2904 NDCG=0.1683 COV=0.6154 LogPop=1.0147 SI=17.8067 (sampled(1pos+neg))
+Epoch 218 | loss=0.015557
+VAL metrics:
+  K=10: P=0.0229 R=0.2290 NDCG=0.1527 COV=0.3978 LogPop=1.1685 SI=17.5849 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2904 NDCG=0.1682 COV=0.6155 LogPop=1.0146 SI=17.8070 (sampled(1pos+neg))
+Epoch 219 | loss=0.015776
+VAL metrics:
+  K=10: P=0.0229 R=0.2288 NDCG=0.1526 COV=0.3978 LogPop=1.1683 SI=17.5852 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2902 NDCG=0.1680 COV=0.6156 LogPop=1.0145 SI=17.8071 (sampled(1pos+neg))
+Epoch 220 | loss=0.014899
+VAL metrics:
+  K=10: P=0.0229 R=0.2288 NDCG=0.1525 COV=0.3981 LogPop=1.1680 SI=17.5856 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2901 NDCG=0.1680 COV=0.6159 LogPop=1.0143 SI=17.8073 (sampled(1pos+neg))
+Epoch 221 | loss=0.015541
+VAL metrics:
+  K=10: P=0.0229 R=0.2289 NDCG=0.1525 COV=0.3983 LogPop=1.1677 SI=17.5861 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2900 NDCG=0.1678 COV=0.6159 LogPop=1.0142 SI=17.8075 (sampled(1pos+neg))
+Epoch 222 | loss=0.014844
+VAL metrics:
+  K=10: P=0.0229 R=0.2290 NDCG=0.1524 COV=0.3984 LogPop=1.1674 SI=17.5865 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2900 NDCG=0.1678 COV=0.6161 LogPop=1.0141 SI=17.8077 (sampled(1pos+neg))
+Epoch 223 | loss=0.015990
+VAL metrics:
+  K=10: P=0.0229 R=0.2288 NDCG=0.1523 COV=0.3985 LogPop=1.1672 SI=17.5868 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2902 NDCG=0.1677 COV=0.6160 LogPop=1.0139 SI=17.8079 (sampled(1pos+neg))
+Epoch 224 | loss=0.015727
+VAL metrics:
+  K=10: P=0.0229 R=0.2289 NDCG=0.1524 COV=0.3987 LogPop=1.1669 SI=17.5871 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2899 NDCG=0.1677 COV=0.6161 LogPop=1.0138 SI=17.8081 (sampled(1pos+neg))
+Epoch 225 | loss=0.015230
+VAL metrics:
+  K=10: P=0.0229 R=0.2289 NDCG=0.1523 COV=0.3988 LogPop=1.1665 SI=17.5877 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2896 NDCG=0.1676 COV=0.6162 LogPop=1.0135 SI=17.8084 (sampled(1pos+neg))
+Epoch 226 | loss=0.015391
+VAL metrics:
+  K=10: P=0.0229 R=0.2287 NDCG=0.1522 COV=0.3989 LogPop=1.1661 SI=17.5883 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2894 NDCG=0.1674 COV=0.6164 LogPop=1.0133 SI=17.8087 (sampled(1pos+neg))
+Epoch 227 | loss=0.014923
+VAL metrics:
+  K=10: P=0.0229 R=0.2287 NDCG=0.1521 COV=0.3991 LogPop=1.1659 SI=17.5886 (sampled(1pos+neg))
+  K=20: P=0.0145 R=0.2890 NDCG=0.1673 COV=0.6165 LogPop=1.0131 SI=17.8090 (sampled(1pos+neg))
+Epoch 228 | loss=0.014956
+VAL metrics:
+  K=10: P=0.0229 R=0.2285 NDCG=0.1520 COV=0.3993 LogPop=1.1656 SI=17.5891 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2886 NDCG=0.1671 COV=0.6167 LogPop=1.0130 SI=17.8093 (sampled(1pos+neg))
+Epoch 229 | loss=0.014968
+VAL metrics:
+  K=10: P=0.0228 R=0.2281 NDCG=0.1518 COV=0.3994 LogPop=1.1651 SI=17.5897 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2885 NDCG=0.1670 COV=0.6167 LogPop=1.0128 SI=17.8095 (sampled(1pos+neg))
+Epoch 230 | loss=0.015138
+VAL metrics:
+  K=10: P=0.0228 R=0.2280 NDCG=0.1517 COV=0.3996 LogPop=1.1647 SI=17.5903 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2882 NDCG=0.1668 COV=0.6168 LogPop=1.0127 SI=17.8097 (sampled(1pos+neg))
+Epoch 231 | loss=0.014382
+VAL metrics:
+  K=10: P=0.0228 R=0.2279 NDCG=0.1516 COV=0.3998 LogPop=1.1645 SI=17.5906 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2882 NDCG=0.1667 COV=0.6169 LogPop=1.0125 SI=17.8100 (sampled(1pos+neg))
+Epoch 232 | loss=0.014485
+VAL metrics:
+  K=10: P=0.0228 R=0.2276 NDCG=0.1514 COV=0.4000 LogPop=1.1642 SI=17.5911 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2881 NDCG=0.1666 COV=0.6171 LogPop=1.0123 SI=17.8102 (sampled(1pos+neg))
+Epoch 233 | loss=0.014374
+VAL metrics:
+  K=10: P=0.0228 R=0.2278 NDCG=0.1514 COV=0.4003 LogPop=1.1638 SI=17.5916 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2884 NDCG=0.1666 COV=0.6171 LogPop=1.0122 SI=17.8104 (sampled(1pos+neg))
+Epoch 234 | loss=0.014011
+VAL metrics:
+  K=10: P=0.0228 R=0.2276 NDCG=0.1512 COV=0.4004 LogPop=1.1634 SI=17.5922 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2882 NDCG=0.1665 COV=0.6173 LogPop=1.0120 SI=17.8106 (sampled(1pos+neg))
+Epoch 235 | loss=0.014570
+VAL metrics:
+  K=10: P=0.0228 R=0.2275 NDCG=0.1512 COV=0.4005 LogPop=1.1631 SI=17.5926 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2881 NDCG=0.1664 COV=0.6174 LogPop=1.0119 SI=17.8108 (sampled(1pos+neg))
+Epoch 236 | loss=0.014779
+VAL metrics:
+  K=10: P=0.0227 R=0.2271 NDCG=0.1510 COV=0.4007 LogPop=1.1628 SI=17.5931 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2878 NDCG=0.1662 COV=0.6174 LogPop=1.0117 SI=17.8110 (sampled(1pos+neg))
+Epoch 237 | loss=0.014484
+VAL metrics:
+  K=10: P=0.0227 R=0.2270 NDCG=0.1510 COV=0.4010 LogPop=1.1624 SI=17.5937 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2876 NDCG=0.1662 COV=0.6175 LogPop=1.0116 SI=17.8112 (sampled(1pos+neg))
+Epoch 238 | loss=0.014422
+VAL metrics:
+  K=10: P=0.0227 R=0.2268 NDCG=0.1508 COV=0.4012 LogPop=1.1620 SI=17.5943 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2878 NDCG=0.1662 COV=0.6178 LogPop=1.0114 SI=17.8115 (sampled(1pos+neg))
+Epoch 239 | loss=0.014474
+VAL metrics:
+  K=10: P=0.0227 R=0.2267 NDCG=0.1507 COV=0.4014 LogPop=1.1615 SI=17.5949 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2878 NDCG=0.1660 COV=0.6180 LogPop=1.0112 SI=17.8117 (sampled(1pos+neg))
+Epoch 240 | loss=0.013666
+VAL metrics:
+  K=10: P=0.0226 R=0.2263 NDCG=0.1504 COV=0.4016 LogPop=1.1613 SI=17.5953 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2877 NDCG=0.1659 COV=0.6182 LogPop=1.0111 SI=17.8119 (sampled(1pos+neg))
+Epoch 241 | loss=0.013320
+VAL metrics:
+  K=10: P=0.0226 R=0.2259 NDCG=0.1503 COV=0.4017 LogPop=1.1609 SI=17.5958 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2874 NDCG=0.1657 COV=0.6183 LogPop=1.0109 SI=17.8122 (sampled(1pos+neg))
+Epoch 242 | loss=0.013489
+VAL metrics:
+  K=10: P=0.0226 R=0.2260 NDCG=0.1502 COV=0.4018 LogPop=1.1606 SI=17.5962 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2872 NDCG=0.1656 COV=0.6185 LogPop=1.0108 SI=17.8124 (sampled(1pos+neg))
+Epoch 243 | loss=0.013781
+VAL metrics:
+  K=10: P=0.0226 R=0.2257 NDCG=0.1501 COV=0.4019 LogPop=1.1603 SI=17.5967 (sampled(1pos+neg))
+  K=20: P=0.0144 R=0.2870 NDCG=0.1655 COV=0.6186 LogPop=1.0107 SI=17.8126 (sampled(1pos+neg))
+Epoch 244 | loss=0.013441
+VAL metrics:
+  K=10: P=0.0226 R=0.2255 NDCG=0.1499 COV=0.4021 LogPop=1.1599 SI=17.5972 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2866 NDCG=0.1653 COV=0.6188 LogPop=1.0106 SI=17.8127 (sampled(1pos+neg))
+Epoch 245 | loss=0.013668
+VAL metrics:
+  K=10: P=0.0225 R=0.2253 NDCG=0.1498 COV=0.4023 LogPop=1.1595 SI=17.5978 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2867 NDCG=0.1652 COV=0.6190 LogPop=1.0104 SI=17.8129 (sampled(1pos+neg))
+Epoch 246 | loss=0.013864
+VAL metrics:
+  K=10: P=0.0225 R=0.2251 NDCG=0.1497 COV=0.4025 LogPop=1.1591 SI=17.5983 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2867 NDCG=0.1652 COV=0.6191 LogPop=1.0102 SI=17.8132 (sampled(1pos+neg))
+Epoch 247 | loss=0.013856
+VAL metrics:
+  K=10: P=0.0225 R=0.2249 NDCG=0.1497 COV=0.4027 LogPop=1.1589 SI=17.5986 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2864 NDCG=0.1651 COV=0.6192 LogPop=1.0101 SI=17.8134 (sampled(1pos+neg))
+Epoch 248 | loss=0.013833
+VAL metrics:
+  K=10: P=0.0225 R=0.2248 NDCG=0.1495 COV=0.4029 LogPop=1.1586 SI=17.5991 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2863 NDCG=0.1650 COV=0.6192 LogPop=1.0099 SI=17.8136 (sampled(1pos+neg))
+Epoch 249 | loss=0.012972
+VAL metrics:
+  K=10: P=0.0225 R=0.2249 NDCG=0.1495 COV=0.4031 LogPop=1.1583 SI=17.5996 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2862 NDCG=0.1649 COV=0.6192 LogPop=1.0098 SI=17.8139 (sampled(1pos+neg))
+Epoch 250 | loss=0.013996
+VAL metrics:
+  K=10: P=0.0225 R=0.2251 NDCG=0.1495 COV=0.4032 LogPop=1.1580 SI=17.6000 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2862 NDCG=0.1649 COV=0.6194 LogPop=1.0096 SI=17.8140 (sampled(1pos+neg))
+Epoch 251 | loss=0.013603
+VAL metrics:
+  K=10: P=0.0225 R=0.2249 NDCG=0.1494 COV=0.4033 LogPop=1.1577 SI=17.6004 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2861 NDCG=0.1647 COV=0.6194 LogPop=1.0094 SI=17.8144 (sampled(1pos+neg))
+Epoch 252 | loss=0.012930
+VAL metrics:
+  K=10: P=0.0225 R=0.2248 NDCG=0.1493 COV=0.4033 LogPop=1.1575 SI=17.6007 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2862 NDCG=0.1647 COV=0.6196 LogPop=1.0093 SI=17.8145 (sampled(1pos+neg))
+Epoch 253 | loss=0.013033
+VAL metrics:
+  K=10: P=0.0224 R=0.2244 NDCG=0.1491 COV=0.4034 LogPop=1.1572 SI=17.6012 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2858 NDCG=0.1646 COV=0.6195 LogPop=1.0092 SI=17.8146 (sampled(1pos+neg))
+Epoch 254 | loss=0.012812
+VAL metrics:
+  K=10: P=0.0224 R=0.2245 NDCG=0.1490 COV=0.4036 LogPop=1.1567 SI=17.6018 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2858 NDCG=0.1644 COV=0.6197 LogPop=1.0090 SI=17.8149 (sampled(1pos+neg))
+Epoch 255 | loss=0.013120
+VAL metrics:
+  K=10: P=0.0225 R=0.2246 NDCG=0.1490 COV=0.4038 LogPop=1.1565 SI=17.6022 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2854 NDCG=0.1643 COV=0.6198 LogPop=1.0089 SI=17.8151 (sampled(1pos+neg))
+Epoch 256 | loss=0.012535
+VAL metrics:
+  K=10: P=0.0225 R=0.2245 NDCG=0.1489 COV=0.4039 LogPop=1.1561 SI=17.6027 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2855 NDCG=0.1642 COV=0.6198 LogPop=1.0087 SI=17.8154 (sampled(1pos+neg))
+Epoch 257 | loss=0.013085
+VAL metrics:
+  K=10: P=0.0224 R=0.2245 NDCG=0.1488 COV=0.4039 LogPop=1.1559 SI=17.6031 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2857 NDCG=0.1641 COV=0.6200 LogPop=1.0086 SI=17.8155 (sampled(1pos+neg))
+Epoch 258 | loss=0.012372
+VAL metrics:
+  K=10: P=0.0224 R=0.2244 NDCG=0.1486 COV=0.4042 LogPop=1.1556 SI=17.6035 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2856 NDCG=0.1640 COV=0.6200 LogPop=1.0085 SI=17.8158 (sampled(1pos+neg))
+Epoch 259 | loss=0.012758
+VAL metrics:
+  K=10: P=0.0224 R=0.2242 NDCG=0.1485 COV=0.4044 LogPop=1.1553 SI=17.6039 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2853 NDCG=0.1639 COV=0.6201 LogPop=1.0084 SI=17.8159 (sampled(1pos+neg))
+Epoch 260 | loss=0.012229
+VAL metrics:
+  K=10: P=0.0224 R=0.2239 NDCG=0.1484 COV=0.4046 LogPop=1.1548 SI=17.6046 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2853 NDCG=0.1638 COV=0.6203 LogPop=1.0082 SI=17.8161 (sampled(1pos+neg))
+Epoch 261 | loss=0.013267
+VAL metrics:
+  K=10: P=0.0224 R=0.2240 NDCG=0.1483 COV=0.4047 LogPop=1.1547 SI=17.6048 (sampled(1pos+neg))
+  K=20: P=0.0143 R=0.2850 NDCG=0.1636 COV=0.6203 LogPop=1.0081 SI=17.8163 (sampled(1pos+neg))
+Epoch 262 | loss=0.012735
+VAL metrics:
+  K=10: P=0.0224 R=0.2236 NDCG=0.1481 COV=0.4048 LogPop=1.1543 SI=17.6053 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2849 NDCG=0.1635 COV=0.6204 LogPop=1.0080 SI=17.8165 (sampled(1pos+neg))
+Epoch 263 | loss=0.013079
+VAL metrics:
+  K=10: P=0.0224 R=0.2236 NDCG=0.1481 COV=0.4049 LogPop=1.1541 SI=17.6057 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2848 NDCG=0.1635 COV=0.6204 LogPop=1.0078 SI=17.8167 (sampled(1pos+neg))
+Epoch 264 | loss=0.012249
+VAL metrics:
+  K=10: P=0.0224 R=0.2235 NDCG=0.1479 COV=0.4051 LogPop=1.1536 SI=17.6063 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2846 NDCG=0.1633 COV=0.6205 LogPop=1.0076 SI=17.8169 (sampled(1pos+neg))
+Epoch 265 | loss=0.012522
+VAL metrics:
+  K=10: P=0.0223 R=0.2232 NDCG=0.1478 COV=0.4053 LogPop=1.1534 SI=17.6067 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2847 NDCG=0.1633 COV=0.6206 LogPop=1.0075 SI=17.8172 (sampled(1pos+neg))
+Epoch 266 | loss=0.011670
+VAL metrics:
+  K=10: P=0.0223 R=0.2229 NDCG=0.1478 COV=0.4055 LogPop=1.1531 SI=17.6071 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2846 NDCG=0.1633 COV=0.6208 LogPop=1.0073 SI=17.8174 (sampled(1pos+neg))
+Epoch 267 | loss=0.012773
+VAL metrics:
+  K=10: P=0.0223 R=0.2227 NDCG=0.1477 COV=0.4055 LogPop=1.1528 SI=17.6076 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2842 NDCG=0.1632 COV=0.6210 LogPop=1.0072 SI=17.8176 (sampled(1pos+neg))
+Epoch 268 | loss=0.012854
+VAL metrics:
+  K=10: P=0.0223 R=0.2227 NDCG=0.1477 COV=0.4056 LogPop=1.1523 SI=17.6082 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2841 NDCG=0.1631 COV=0.6211 LogPop=1.0071 SI=17.8177 (sampled(1pos+neg))
+Epoch 269 | loss=0.012430
+VAL metrics:
+  K=10: P=0.0223 R=0.2226 NDCG=0.1476 COV=0.4059 LogPop=1.1520 SI=17.6087 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2837 NDCG=0.1629 COV=0.6212 LogPop=1.0069 SI=17.8180 (sampled(1pos+neg))
+Epoch 270 | loss=0.011448
+VAL metrics:
+  K=10: P=0.0222 R=0.2222 NDCG=0.1474 COV=0.4061 LogPop=1.1516 SI=17.6093 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2837 NDCG=0.1629 COV=0.6211 LogPop=1.0067 SI=17.8183 (sampled(1pos+neg))
+Epoch 271 | loss=0.011808
+VAL metrics:
+  K=10: P=0.0222 R=0.2220 NDCG=0.1473 COV=0.4061 LogPop=1.1513 SI=17.6096 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2836 NDCG=0.1629 COV=0.6213 LogPop=1.0066 SI=17.8184 (sampled(1pos+neg))
+Epoch 272 | loss=0.012295
+VAL metrics:
+  K=10: P=0.0222 R=0.2218 NDCG=0.1472 COV=0.4063 LogPop=1.1511 SI=17.6099 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2836 NDCG=0.1628 COV=0.6214 LogPop=1.0065 SI=17.8186 (sampled(1pos+neg))
+Epoch 273 | loss=0.011703
+VAL metrics:
+  K=10: P=0.0222 R=0.2216 NDCG=0.1470 COV=0.4064 LogPop=1.1510 SI=17.6101 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2835 NDCG=0.1626 COV=0.6215 LogPop=1.0063 SI=17.8188 (sampled(1pos+neg))
+Epoch 274 | loss=0.012209
+VAL metrics:
+  K=10: P=0.0222 R=0.2218 NDCG=0.1470 COV=0.4066 LogPop=1.1507 SI=17.6105 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2835 NDCG=0.1625 COV=0.6215 LogPop=1.0062 SI=17.8190 (sampled(1pos+neg))
+Epoch 275 | loss=0.011961
+VAL metrics:
+  K=10: P=0.0222 R=0.2219 NDCG=0.1469 COV=0.4066 LogPop=1.1503 SI=17.6110 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2833 NDCG=0.1624 COV=0.6214 LogPop=1.0060 SI=17.8192 (sampled(1pos+neg))
+Epoch 276 | loss=0.012340
+VAL metrics:
+  K=10: P=0.0222 R=0.2219 NDCG=0.1468 COV=0.4067 LogPop=1.1501 SI=17.6115 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2833 NDCG=0.1623 COV=0.6213 LogPop=1.0059 SI=17.8194 (sampled(1pos+neg))
+Epoch 277 | loss=0.011375
+VAL metrics:
+  K=10: P=0.0222 R=0.2218 NDCG=0.1467 COV=0.4068 LogPop=1.1496 SI=17.6121 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2829 NDCG=0.1621 COV=0.6214 LogPop=1.0058 SI=17.8196 (sampled(1pos+neg))
+Epoch 278 | loss=0.011734
+VAL metrics:
+  K=10: P=0.0222 R=0.2219 NDCG=0.1466 COV=0.4070 LogPop=1.1494 SI=17.6124 (sampled(1pos+neg))
+  K=20: P=0.0142 R=0.2830 NDCG=0.1620 COV=0.6214 LogPop=1.0056 SI=17.8198 (sampled(1pos+neg))
+Epoch 279 | loss=0.011746
+VAL metrics:
+  K=10: P=0.0222 R=0.2215 NDCG=0.1464 COV=0.4072 LogPop=1.1491 SI=17.6128 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2828 NDCG=0.1619 COV=0.6214 LogPop=1.0055 SI=17.8200 (sampled(1pos+neg))
+Epoch 280 | loss=0.010812
+VAL metrics:
+  K=10: P=0.0222 R=0.2216 NDCG=0.1464 COV=0.4072 LogPop=1.1488 SI=17.6133 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2826 NDCG=0.1618 COV=0.6216 LogPop=1.0053 SI=17.8203 (sampled(1pos+neg))
+Epoch 281 | loss=0.011906
+VAL metrics:
+  K=10: P=0.0222 R=0.2216 NDCG=0.1464 COV=0.4073 LogPop=1.1485 SI=17.6137 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2825 NDCG=0.1618 COV=0.6217 LogPop=1.0052 SI=17.8205 (sampled(1pos+neg))
+Epoch 282 | loss=0.011560
+VAL metrics:
+  K=10: P=0.0221 R=0.2213 NDCG=0.1462 COV=0.4075 LogPop=1.1482 SI=17.6141 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2823 NDCG=0.1616 COV=0.6219 LogPop=1.0050 SI=17.8207 (sampled(1pos+neg))
+Epoch 283 | loss=0.011754
+VAL metrics:
+  K=10: P=0.0221 R=0.2210 NDCG=0.1461 COV=0.4076 LogPop=1.1480 SI=17.6145 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2825 NDCG=0.1616 COV=0.6219 LogPop=1.0049 SI=17.8209 (sampled(1pos+neg))
+Epoch 284 | loss=0.012296
+VAL metrics:
+  K=10: P=0.0221 R=0.2207 NDCG=0.1459 COV=0.4078 LogPop=1.1476 SI=17.6150 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2827 NDCG=0.1615 COV=0.6220 LogPop=1.0047 SI=17.8211 (sampled(1pos+neg))
+Epoch 285 | loss=0.011886
+VAL metrics:
+  K=10: P=0.0221 R=0.2208 NDCG=0.1459 COV=0.4080 LogPop=1.1473 SI=17.6154 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2826 NDCG=0.1615 COV=0.6222 LogPop=1.0047 SI=17.8212 (sampled(1pos+neg))
+Epoch 286 | loss=0.010900
+VAL metrics:
+  K=10: P=0.0221 R=0.2205 NDCG=0.1457 COV=0.4082 LogPop=1.1470 SI=17.6158 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2826 NDCG=0.1613 COV=0.6222 LogPop=1.0046 SI=17.8213 (sampled(1pos+neg))
+Epoch 287 | loss=0.010504
+VAL metrics:
+  K=10: P=0.0221 R=0.2207 NDCG=0.1458 COV=0.4083 LogPop=1.1468 SI=17.6162 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2825 NDCG=0.1613 COV=0.6223 LogPop=1.0045 SI=17.8215 (sampled(1pos+neg))
+Epoch 288 | loss=0.010890
+VAL metrics:
+  K=10: P=0.0221 R=0.2206 NDCG=0.1456 COV=0.4083 LogPop=1.1465 SI=17.6166 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2824 NDCG=0.1612 COV=0.6223 LogPop=1.0043 SI=17.8217 (sampled(1pos+neg))
+Epoch 289 | loss=0.011012
+VAL metrics:
+  K=10: P=0.0220 R=0.2202 NDCG=0.1455 COV=0.4085 LogPop=1.1461 SI=17.6172 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2821 NDCG=0.1611 COV=0.6224 LogPop=1.0042 SI=17.8219 (sampled(1pos+neg))
+Epoch 290 | loss=0.010979
+VAL metrics:
+  K=10: P=0.0220 R=0.2202 NDCG=0.1454 COV=0.4086 LogPop=1.1459 SI=17.6175 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2819 NDCG=0.1610 COV=0.6226 LogPop=1.0041 SI=17.8221 (sampled(1pos+neg))
+Epoch 291 | loss=0.011078
+VAL metrics:
+  K=10: P=0.0220 R=0.2197 NDCG=0.1452 COV=0.4089 LogPop=1.1455 SI=17.6180 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2819 NDCG=0.1609 COV=0.6226 LogPop=1.0040 SI=17.8222 (sampled(1pos+neg))
+Epoch 292 | loss=0.010526
+VAL metrics:
+  K=10: P=0.0220 R=0.2197 NDCG=0.1451 COV=0.4090 LogPop=1.1454 SI=17.6182 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2821 NDCG=0.1608 COV=0.6228 LogPop=1.0038 SI=17.8224 (sampled(1pos+neg))
+Epoch 293 | loss=0.010724
+VAL metrics:
+  K=10: P=0.0219 R=0.2193 NDCG=0.1449 COV=0.4091 LogPop=1.1450 SI=17.6187 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2821 NDCG=0.1607 COV=0.6229 LogPop=1.0036 SI=17.8227 (sampled(1pos+neg))
+Epoch 294 | loss=0.011305
+VAL metrics:
+  K=10: P=0.0219 R=0.2195 NDCG=0.1448 COV=0.4093 LogPop=1.1447 SI=17.6192 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2819 NDCG=0.1606 COV=0.6230 LogPop=1.0034 SI=17.8230 (sampled(1pos+neg))
+Epoch 295 | loss=0.010777
+VAL metrics:
+  K=10: P=0.0219 R=0.2192 NDCG=0.1447 COV=0.4095 LogPop=1.1443 SI=17.6198 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2821 NDCG=0.1605 COV=0.6230 LogPop=1.0034 SI=17.8231 (sampled(1pos+neg))
+Epoch 296 | loss=0.011091
+VAL metrics:
+  K=10: P=0.0219 R=0.2192 NDCG=0.1446 COV=0.4096 LogPop=1.1441 SI=17.6201 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2819 NDCG=0.1604 COV=0.6230 LogPop=1.0032 SI=17.8233 (sampled(1pos+neg))
+Epoch 297 | loss=0.010392
+VAL metrics:
+  K=10: P=0.0219 R=0.2192 NDCG=0.1445 COV=0.4097 LogPop=1.1438 SI=17.6205 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2815 NDCG=0.1602 COV=0.6232 LogPop=1.0032 SI=17.8233 (sampled(1pos+neg))
+Epoch 298 | loss=0.010890
+VAL metrics:
+  K=10: P=0.0219 R=0.2191 NDCG=0.1444 COV=0.4097 LogPop=1.1436 SI=17.6208 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2815 NDCG=0.1601 COV=0.6233 LogPop=1.0030 SI=17.8236 (sampled(1pos+neg))
+Epoch 299 | loss=0.011048
+VAL metrics:
+  K=10: P=0.0219 R=0.2190 NDCG=0.1443 COV=0.4100 LogPop=1.1431 SI=17.6215 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2812 NDCG=0.1599 COV=0.6234 LogPop=1.0028 SI=17.8239 (sampled(1pos+neg))
+Epoch 300 | loss=0.010240
+VAL metrics:
+  K=10: P=0.0219 R=0.2189 NDCG=0.1442 COV=0.4101 LogPop=1.1427 SI=17.6221 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2812 NDCG=0.1599 COV=0.6235 LogPop=1.0027 SI=17.8240 (sampled(1pos+neg))
+Epoch 301 | loss=0.010110
+VAL metrics:
+  K=10: P=0.0219 R=0.2188 NDCG=0.1442 COV=0.4102 LogPop=1.1424 SI=17.6225 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2811 NDCG=0.1599 COV=0.6236 LogPop=1.0027 SI=17.8241 (sampled(1pos+neg))
+Epoch 302 | loss=0.009835
+VAL metrics:
+  K=10: P=0.0219 R=0.2188 NDCG=0.1441 COV=0.4102 LogPop=1.1423 SI=17.6227 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2813 NDCG=0.1598 COV=0.6237 LogPop=1.0026 SI=17.8243 (sampled(1pos+neg))
+Epoch 303 | loss=0.011462
+VAL metrics:
+  K=10: P=0.0219 R=0.2187 NDCG=0.1440 COV=0.4104 LogPop=1.1419 SI=17.6233 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2812 NDCG=0.1597 COV=0.6238 LogPop=1.0024 SI=17.8244 (sampled(1pos+neg))
+Epoch 304 | loss=0.010981
+VAL metrics:
+  K=10: P=0.0219 R=0.2185 NDCG=0.1439 COV=0.4105 LogPop=1.1417 SI=17.6236 (sampled(1pos+neg))
+  K=20: P=0.0141 R=0.2812 NDCG=0.1596 COV=0.6239 LogPop=1.0023 SI=17.8247 (sampled(1pos+neg))
+Epoch 305 | loss=0.010585
+VAL metrics:
+  K=10: P=0.0219 R=0.2185 NDCG=0.1438 COV=0.4106 LogPop=1.1413 SI=17.6240 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2810 NDCG=0.1595 COV=0.6240 LogPop=1.0021 SI=17.8250 (sampled(1pos+neg))
+Epoch 306 | loss=0.010384
+VAL metrics:
+  K=10: P=0.0218 R=0.2183 NDCG=0.1437 COV=0.4106 LogPop=1.1410 SI=17.6245 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2808 NDCG=0.1594 COV=0.6241 LogPop=1.0019 SI=17.8252 (sampled(1pos+neg))
+Epoch 307 | loss=0.010261
+VAL metrics:
+  K=10: P=0.0218 R=0.2180 NDCG=0.1435 COV=0.4107 LogPop=1.1407 SI=17.6249 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2807 NDCG=0.1593 COV=0.6241 LogPop=1.0017 SI=17.8255 (sampled(1pos+neg))
+Epoch 308 | loss=0.010548
+VAL metrics:
+  K=10: P=0.0218 R=0.2180 NDCG=0.1435 COV=0.4109 LogPop=1.1404 SI=17.6254 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2806 NDCG=0.1593 COV=0.6243 LogPop=1.0017 SI=17.8256 (sampled(1pos+neg))
+Epoch 309 | loss=0.010054
+VAL metrics:
+  K=10: P=0.0217 R=0.2175 NDCG=0.1433 COV=0.4110 LogPop=1.1401 SI=17.6259 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2806 NDCG=0.1592 COV=0.6243 LogPop=1.0015 SI=17.8258 (sampled(1pos+neg))
+Epoch 310 | loss=0.010401
+VAL metrics:
+  K=10: P=0.0218 R=0.2176 NDCG=0.1433 COV=0.4111 LogPop=1.1399 SI=17.6261 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2807 NDCG=0.1592 COV=0.6245 LogPop=1.0014 SI=17.8259 (sampled(1pos+neg))
+Epoch 311 | loss=0.009711
+VAL metrics:
+  K=10: P=0.0218 R=0.2175 NDCG=0.1433 COV=0.4113 LogPop=1.1397 SI=17.6264 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2807 NDCG=0.1591 COV=0.6245 LogPop=1.0013 SI=17.8261 (sampled(1pos+neg))
+Epoch 312 | loss=0.010322
+VAL metrics:
+  K=10: P=0.0218 R=0.2176 NDCG=0.1433 COV=0.4113 LogPop=1.1396 SI=17.6266 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2803 NDCG=0.1591 COV=0.6245 LogPop=1.0011 SI=17.8263 (sampled(1pos+neg))
+Epoch 313 | loss=0.010074
+VAL metrics:
+  K=10: P=0.0217 R=0.2174 NDCG=0.1432 COV=0.4114 LogPop=1.1393 SI=17.6270 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2803 NDCG=0.1590 COV=0.6247 LogPop=1.0010 SI=17.8264 (sampled(1pos+neg))
+Epoch 314 | loss=0.010576
+VAL metrics:
+  K=10: P=0.0217 R=0.2174 NDCG=0.1431 COV=0.4116 LogPop=1.1389 SI=17.6275 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2801 NDCG=0.1589 COV=0.6247 LogPop=1.0009 SI=17.8267 (sampled(1pos+neg))
+Epoch 315 | loss=0.009672
+VAL metrics:
+  K=10: P=0.0217 R=0.2173 NDCG=0.1430 COV=0.4117 LogPop=1.1387 SI=17.6279 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2802 NDCG=0.1588 COV=0.6247 LogPop=1.0008 SI=17.8268 (sampled(1pos+neg))
+Epoch 316 | loss=0.010094
+VAL metrics:
+  K=10: P=0.0217 R=0.2169 NDCG=0.1428 COV=0.4119 LogPop=1.1383 SI=17.6284 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2801 NDCG=0.1587 COV=0.6247 LogPop=1.0007 SI=17.8270 (sampled(1pos+neg))
+Epoch 317 | loss=0.010351
+VAL metrics:
+  K=10: P=0.0217 R=0.2168 NDCG=0.1426 COV=0.4121 LogPop=1.1381 SI=17.6287 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2802 NDCG=0.1586 COV=0.6248 LogPop=1.0005 SI=17.8272 (sampled(1pos+neg))
+Epoch 318 | loss=0.009572
+VAL metrics:
+  K=10: P=0.0217 R=0.2165 NDCG=0.1425 COV=0.4123 LogPop=1.1378 SI=17.6292 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2801 NDCG=0.1585 COV=0.6250 LogPop=1.0003 SI=17.8275 (sampled(1pos+neg))
+Epoch 319 | loss=0.009426
+VAL metrics:
+  K=10: P=0.0216 R=0.2164 NDCG=0.1424 COV=0.4125 LogPop=1.1375 SI=17.6295 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2799 NDCG=0.1584 COV=0.6251 LogPop=1.0002 SI=17.8276 (sampled(1pos+neg))
+Epoch 320 | loss=0.009746
+VAL metrics:
+  K=10: P=0.0216 R=0.2162 NDCG=0.1423 COV=0.4127 LogPop=1.1372 SI=17.6300 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2798 NDCG=0.1583 COV=0.6251 LogPop=1.0001 SI=17.8278 (sampled(1pos+neg))
+Epoch 321 | loss=0.009286
+VAL metrics:
+  K=10: P=0.0216 R=0.2161 NDCG=0.1423 COV=0.4128 LogPop=1.1372 SI=17.6301 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2797 NDCG=0.1583 COV=0.6252 LogPop=1.0000 SI=17.8279 (sampled(1pos+neg))
+Epoch 322 | loss=0.009096
+VAL metrics:
+  K=10: P=0.0216 R=0.2158 NDCG=0.1422 COV=0.4129 LogPop=1.1369 SI=17.6305 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2798 NDCG=0.1583 COV=0.6252 LogPop=0.9999 SI=17.8280 (sampled(1pos+neg))
+Epoch 323 | loss=0.008758
+VAL metrics:
+  K=10: P=0.0216 R=0.2159 NDCG=0.1422 COV=0.4130 LogPop=1.1367 SI=17.6308 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2799 NDCG=0.1583 COV=0.6254 LogPop=0.9998 SI=17.8282 (sampled(1pos+neg))
+Epoch 324 | loss=0.009599
+VAL metrics:
+  K=10: P=0.0216 R=0.2159 NDCG=0.1422 COV=0.4131 LogPop=1.1364 SI=17.6312 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2800 NDCG=0.1583 COV=0.6254 LogPop=0.9997 SI=17.8283 (sampled(1pos+neg))
+Epoch 325 | loss=0.009457
+VAL metrics:
+  K=10: P=0.0216 R=0.2160 NDCG=0.1422 COV=0.4133 LogPop=1.1361 SI=17.6316 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2797 NDCG=0.1582 COV=0.6256 LogPop=0.9996 SI=17.8285 (sampled(1pos+neg))
+Epoch 326 | loss=0.009130
+VAL metrics:
+  K=10: P=0.0216 R=0.2158 NDCG=0.1420 COV=0.4133 LogPop=1.1360 SI=17.6318 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2796 NDCG=0.1580 COV=0.6256 LogPop=0.9995 SI=17.8286 (sampled(1pos+neg))
+Epoch 327 | loss=0.009718
+VAL metrics:
+  K=10: P=0.0216 R=0.2156 NDCG=0.1418 COV=0.4133 LogPop=1.1357 SI=17.6321 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2796 NDCG=0.1579 COV=0.6258 LogPop=0.9995 SI=17.8287 (sampled(1pos+neg))
+Epoch 328 | loss=0.010064
+VAL metrics:
+  K=10: P=0.0215 R=0.2155 NDCG=0.1417 COV=0.4135 LogPop=1.1355 SI=17.6324 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2796 NDCG=0.1578 COV=0.6259 LogPop=0.9993 SI=17.8290 (sampled(1pos+neg))
+Epoch 329 | loss=0.009508
+VAL metrics:
+  K=10: P=0.0216 R=0.2155 NDCG=0.1416 COV=0.4136 LogPop=1.1352 SI=17.6329 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2795 NDCG=0.1577 COV=0.6260 LogPop=0.9991 SI=17.8292 (sampled(1pos+neg))
+Epoch 330 | loss=0.009629
+VAL metrics:
+  K=10: P=0.0216 R=0.2156 NDCG=0.1416 COV=0.4137 LogPop=1.1348 SI=17.6334 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2794 NDCG=0.1576 COV=0.6261 LogPop=0.9990 SI=17.8294 (sampled(1pos+neg))
+Epoch 331 | loss=0.009123
+VAL metrics:
+  K=10: P=0.0215 R=0.2153 NDCG=0.1414 COV=0.4138 LogPop=1.1346 SI=17.6338 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2793 NDCG=0.1575 COV=0.6261 LogPop=0.9989 SI=17.8295 (sampled(1pos+neg))
+Epoch 332 | loss=0.009375
+VAL metrics:
+  K=10: P=0.0215 R=0.2151 NDCG=0.1413 COV=0.4138 LogPop=1.1342 SI=17.6344 (sampled(1pos+neg))
+  K=20: P=0.0140 R=0.2791 NDCG=0.1574 COV=0.6263 LogPop=0.9987 SI=17.8298 (sampled(1pos+neg))
+Epoch 333 | loss=0.009486
+VAL metrics:
+  K=10: P=0.0215 R=0.2147 NDCG=0.1412 COV=0.4139 LogPop=1.1338 SI=17.6349 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2789 NDCG=0.1574 COV=0.6264 LogPop=0.9986 SI=17.8300 (sampled(1pos+neg))
+Epoch 334 | loss=0.009020
+VAL metrics:
+  K=10: P=0.0215 R=0.2147 NDCG=0.1411 COV=0.4139 LogPop=1.1336 SI=17.6352 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2788 NDCG=0.1573 COV=0.6265 LogPop=0.9985 SI=17.8302 (sampled(1pos+neg))
+Epoch 335 | loss=0.008875
+VAL metrics:
+  K=10: P=0.0215 R=0.2146 NDCG=0.1411 COV=0.4141 LogPop=1.1334 SI=17.6355 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2789 NDCG=0.1572 COV=0.6266 LogPop=0.9984 SI=17.8303 (sampled(1pos+neg))
+Epoch 336 | loss=0.009173
+VAL metrics:
+  K=10: P=0.0214 R=0.2144 NDCG=0.1411 COV=0.4141 LogPop=1.1333 SI=17.6357 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2788 NDCG=0.1573 COV=0.6268 LogPop=0.9982 SI=17.8305 (sampled(1pos+neg))
+Epoch 337 | loss=0.009195
+VAL metrics:
+  K=10: P=0.0214 R=0.2141 NDCG=0.1409 COV=0.4142 LogPop=1.1330 SI=17.6361 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2786 NDCG=0.1571 COV=0.6268 LogPop=0.9981 SI=17.8306 (sampled(1pos+neg))
+Epoch 338 | loss=0.009621
+VAL metrics:
+  K=10: P=0.0214 R=0.2143 NDCG=0.1409 COV=0.4144 LogPop=1.1327 SI=17.6365 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2783 NDCG=0.1570 COV=0.6269 LogPop=0.9980 SI=17.8308 (sampled(1pos+neg))
+Epoch 339 | loss=0.009221
+VAL metrics:
+  K=10: P=0.0214 R=0.2144 NDCG=0.1409 COV=0.4145 LogPop=1.1324 SI=17.6369 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2783 NDCG=0.1570 COV=0.6270 LogPop=0.9978 SI=17.8311 (sampled(1pos+neg))
+Epoch 340 | loss=0.008574
+VAL metrics:
+  K=10: P=0.0214 R=0.2142 NDCG=0.1408 COV=0.4146 LogPop=1.1321 SI=17.6374 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2780 NDCG=0.1568 COV=0.6272 LogPop=0.9977 SI=17.8312 (sampled(1pos+neg))
+Epoch 341 | loss=0.009514
+VAL metrics:
+  K=10: P=0.0214 R=0.2142 NDCG=0.1408 COV=0.4149 LogPop=1.1319 SI=17.6376 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2780 NDCG=0.1568 COV=0.6273 LogPop=0.9976 SI=17.8314 (sampled(1pos+neg))
+Epoch 342 | loss=0.008930
+VAL metrics:
+  K=10: P=0.0214 R=0.2142 NDCG=0.1406 COV=0.4150 LogPop=1.1316 SI=17.6380 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2780 NDCG=0.1567 COV=0.6273 LogPop=0.9976 SI=17.8315 (sampled(1pos+neg))
+Epoch 343 | loss=0.009588
+VAL metrics:
+  K=10: P=0.0214 R=0.2140 NDCG=0.1405 COV=0.4151 LogPop=1.1314 SI=17.6384 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2778 NDCG=0.1566 COV=0.6274 LogPop=0.9974 SI=17.8317 (sampled(1pos+neg))
+Epoch 344 | loss=0.008776
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1404 COV=0.4153 LogPop=1.1311 SI=17.6387 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2780 NDCG=0.1566 COV=0.6275 LogPop=0.9973 SI=17.8319 (sampled(1pos+neg))
+Epoch 345 | loss=0.008791
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1403 COV=0.4153 LogPop=1.1309 SI=17.6391 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2780 NDCG=0.1565 COV=0.6276 LogPop=0.9972 SI=17.8320 (sampled(1pos+neg))
+Epoch 346 | loss=0.008861
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1404 COV=0.4154 LogPop=1.1307 SI=17.6394 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2776 NDCG=0.1565 COV=0.6276 LogPop=0.9971 SI=17.8322 (sampled(1pos+neg))
+Epoch 347 | loss=0.008772
+VAL metrics:
+  K=10: P=0.0214 R=0.2135 NDCG=0.1402 COV=0.4155 LogPop=1.1305 SI=17.6397 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2777 NDCG=0.1563 COV=0.6277 LogPop=0.9970 SI=17.8323 (sampled(1pos+neg))
+Epoch 348 | loss=0.009555
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1402 COV=0.4157 LogPop=1.1302 SI=17.6402 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2774 NDCG=0.1562 COV=0.6278 LogPop=0.9968 SI=17.8326 (sampled(1pos+neg))
+Epoch 349 | loss=0.008518
+VAL metrics:
+  K=10: P=0.0213 R=0.2133 NDCG=0.1401 COV=0.4158 LogPop=1.1298 SI=17.6407 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2772 NDCG=0.1562 COV=0.6279 LogPop=0.9966 SI=17.8328 (sampled(1pos+neg))
+Epoch 350 | loss=0.008251
+VAL metrics:
+  K=10: P=0.0213 R=0.2134 NDCG=0.1400 COV=0.4159 LogPop=1.1296 SI=17.6410 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2773 NDCG=0.1561 COV=0.6280 LogPop=0.9965 SI=17.8330 (sampled(1pos+neg))
+Epoch 351 | loss=0.009221
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1401 COV=0.4161 LogPop=1.1294 SI=17.6413 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1560 COV=0.6281 LogPop=0.9964 SI=17.8331 (sampled(1pos+neg))
+Epoch 352 | loss=0.008588
+VAL metrics:
+  K=10: P=0.0214 R=0.2136 NDCG=0.1400 COV=0.4162 LogPop=1.1292 SI=17.6415 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1560 COV=0.6282 LogPop=0.9963 SI=17.8333 (sampled(1pos+neg))
+Epoch 353 | loss=0.008575
+VAL metrics:
+  K=10: P=0.0213 R=0.2133 NDCG=0.1399 COV=0.4163 LogPop=1.1290 SI=17.6418 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2770 NDCG=0.1559 COV=0.6283 LogPop=0.9962 SI=17.8334 (sampled(1pos+neg))
+Epoch 354 | loss=0.008538
+VAL metrics:
+  K=10: P=0.0213 R=0.2132 NDCG=0.1398 COV=0.4164 LogPop=1.1288 SI=17.6421 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2770 NDCG=0.1558 COV=0.6284 LogPop=0.9961 SI=17.8335 (sampled(1pos+neg))
+Epoch 355 | loss=0.009040
+VAL metrics:
+  K=10: P=0.0213 R=0.2131 NDCG=0.1397 COV=0.4164 LogPop=1.1286 SI=17.6424 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1558 COV=0.6286 LogPop=0.9961 SI=17.8336 (sampled(1pos+neg))
+Epoch 356 | loss=0.008680
+VAL metrics:
+  K=10: P=0.0213 R=0.2132 NDCG=0.1396 COV=0.4165 LogPop=1.1284 SI=17.6427 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2768 NDCG=0.1556 COV=0.6288 LogPop=0.9959 SI=17.8338 (sampled(1pos+neg))
+Epoch 357 | loss=0.008335
+VAL metrics:
+  K=10: P=0.0213 R=0.2132 NDCG=0.1395 COV=0.4166 LogPop=1.1282 SI=17.6430 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2768 NDCG=0.1555 COV=0.6288 LogPop=0.9958 SI=17.8340 (sampled(1pos+neg))
+Epoch 358 | loss=0.008330
+VAL metrics:
+  K=10: P=0.0213 R=0.2131 NDCG=0.1395 COV=0.4167 LogPop=1.1279 SI=17.6434 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2767 NDCG=0.1554 COV=0.6290 LogPop=0.9957 SI=17.8342 (sampled(1pos+neg))
+Epoch 359 | loss=0.008383
+VAL metrics:
+  K=10: P=0.0213 R=0.2127 NDCG=0.1393 COV=0.4167 LogPop=1.1276 SI=17.6439 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2768 NDCG=0.1554 COV=0.6291 LogPop=0.9956 SI=17.8343 (sampled(1pos+neg))
+Epoch 360 | loss=0.008751
+VAL metrics:
+  K=10: P=0.0213 R=0.2128 NDCG=0.1393 COV=0.4168 LogPop=1.1274 SI=17.6442 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2769 NDCG=0.1554 COV=0.6293 LogPop=0.9955 SI=17.8344 (sampled(1pos+neg))
+Epoch 361 | loss=0.008166
+VAL metrics:
+  K=10: P=0.0213 R=0.2129 NDCG=0.1393 COV=0.4169 LogPop=1.1271 SI=17.6445 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1554 COV=0.6292 LogPop=0.9954 SI=17.8346 (sampled(1pos+neg))
+Epoch 362 | loss=0.008596
+VAL metrics:
+  K=10: P=0.0213 R=0.2128 NDCG=0.1392 COV=0.4170 LogPop=1.1269 SI=17.6448 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2770 NDCG=0.1553 COV=0.6292 LogPop=0.9952 SI=17.8348 (sampled(1pos+neg))
+Epoch 363 | loss=0.008175
+VAL metrics:
+  K=10: P=0.0213 R=0.2127 NDCG=0.1390 COV=0.4172 LogPop=1.1267 SI=17.6452 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2772 NDCG=0.1552 COV=0.6293 LogPop=0.9951 SI=17.8350 (sampled(1pos+neg))
+Epoch 364 | loss=0.008800
+VAL metrics:
+  K=10: P=0.0213 R=0.2128 NDCG=0.1389 COV=0.4172 LogPop=1.1264 SI=17.6456 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1550 COV=0.6293 LogPop=0.9949 SI=17.8353 (sampled(1pos+neg))
+Epoch 365 | loss=0.007903
+VAL metrics:
+  K=10: P=0.0213 R=0.2125 NDCG=0.1389 COV=0.4173 LogPop=1.1262 SI=17.6459 (sampled(1pos+neg))
+  K=20: P=0.0139 R=0.2771 NDCG=0.1551 COV=0.6294 LogPop=0.9948 SI=17.8355 (sampled(1pos+neg))
+Epoch 366 | loss=0.008209
+VAL metrics:
+  K=10: P=0.0213 R=0.2125 NDCG=0.1388 COV=0.4175 LogPop=1.1261 SI=17.6461 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2766 NDCG=0.1549 COV=0.6294 LogPop=0.9947 SI=17.8356 (sampled(1pos+neg))
+Epoch 367 | loss=0.008202
+VAL metrics:
+  K=10: P=0.0212 R=0.2123 NDCG=0.1387 COV=0.4175 LogPop=1.1257 SI=17.6465 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2766 NDCG=0.1549 COV=0.6295 LogPop=0.9945 SI=17.8358 (sampled(1pos+neg))
+Epoch 368 | loss=0.008004
+VAL metrics:
+  K=10: P=0.0212 R=0.2121 NDCG=0.1386 COV=0.4176 LogPop=1.1254 SI=17.6470 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2760 NDCG=0.1547 COV=0.6296 LogPop=0.9944 SI=17.8361 (sampled(1pos+neg))
+Epoch 369 | loss=0.007958
+VAL metrics:
+  K=10: P=0.0212 R=0.2120 NDCG=0.1386 COV=0.4176 LogPop=1.1252 SI=17.6473 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2761 NDCG=0.1547 COV=0.6296 LogPop=0.9944 SI=17.8361 (sampled(1pos+neg))
+Epoch 370 | loss=0.008010
+VAL metrics:
+  K=10: P=0.0212 R=0.2119 NDCG=0.1386 COV=0.4177 LogPop=1.1250 SI=17.6476 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2758 NDCG=0.1546 COV=0.6297 LogPop=0.9942 SI=17.8363 (sampled(1pos+neg))
+Epoch 371 | loss=0.007795
+VAL metrics:
+  K=10: P=0.0212 R=0.2116 NDCG=0.1384 COV=0.4178 LogPop=1.1246 SI=17.6482 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2759 NDCG=0.1546 COV=0.6297 LogPop=0.9942 SI=17.8364 (sampled(1pos+neg))
+Epoch 372 | loss=0.008996
+VAL metrics:
+  K=10: P=0.0211 R=0.2114 NDCG=0.1384 COV=0.4180 LogPop=1.1243 SI=17.6486 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2760 NDCG=0.1546 COV=0.6297 LogPop=0.9940 SI=17.8366 (sampled(1pos+neg))
+Epoch 373 | loss=0.008188
+VAL metrics:
+  K=10: P=0.0212 R=0.2116 NDCG=0.1383 COV=0.4180 LogPop=1.1240 SI=17.6490 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2757 NDCG=0.1545 COV=0.6298 LogPop=0.9940 SI=17.8366 (sampled(1pos+neg))
+Epoch 374 | loss=0.007767
+VAL metrics:
+  K=10: P=0.0211 R=0.2115 NDCG=0.1384 COV=0.4181 LogPop=1.1238 SI=17.6494 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2758 NDCG=0.1545 COV=0.6299 LogPop=0.9939 SI=17.8367 (sampled(1pos+neg))
+Epoch 375 | loss=0.008025
+VAL metrics:
+  K=10: P=0.0211 R=0.2115 NDCG=0.1383 COV=0.4184 LogPop=1.1236 SI=17.6497 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2760 NDCG=0.1545 COV=0.6300 LogPop=0.9939 SI=17.8368 (sampled(1pos+neg))
+Epoch 376 | loss=0.008163
+VAL metrics:
+  K=10: P=0.0211 R=0.2112 NDCG=0.1382 COV=0.4184 LogPop=1.1233 SI=17.6501 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2761 NDCG=0.1545 COV=0.6301 LogPop=0.9938 SI=17.8369 (sampled(1pos+neg))
+Epoch 377 | loss=0.007949
+VAL metrics:
+  K=10: P=0.0211 R=0.2112 NDCG=0.1382 COV=0.4185 LogPop=1.1231 SI=17.6504 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2761 NDCG=0.1545 COV=0.6301 LogPop=0.9936 SI=17.8371 (sampled(1pos+neg))
+Epoch 378 | loss=0.008002
+VAL metrics:
+  K=10: P=0.0211 R=0.2111 NDCG=0.1381 COV=0.4186 LogPop=1.1229 SI=17.6506 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2760 NDCG=0.1544 COV=0.6302 LogPop=0.9936 SI=17.8373 (sampled(1pos+neg))
+Epoch 379 | loss=0.008388
+VAL metrics:
+  K=10: P=0.0211 R=0.2110 NDCG=0.1380 COV=0.4186 LogPop=1.1227 SI=17.6510 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2760 NDCG=0.1543 COV=0.6303 LogPop=0.9934 SI=17.8375 (sampled(1pos+neg))
+Epoch 380 | loss=0.007770
+VAL metrics:
+  K=10: P=0.0211 R=0.2107 NDCG=0.1377 COV=0.4187 LogPop=1.1226 SI=17.6511 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2756 NDCG=0.1540 COV=0.6303 LogPop=0.9932 SI=17.8377 (sampled(1pos+neg))
+Epoch 381 | loss=0.007784
+VAL metrics:
+  K=10: P=0.0211 R=0.2105 NDCG=0.1376 COV=0.4188 LogPop=1.1223 SI=17.6515 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2754 NDCG=0.1539 COV=0.6304 LogPop=0.9931 SI=17.8379 (sampled(1pos+neg))
+Epoch 382 | loss=0.007977
+VAL metrics:
+  K=10: P=0.0210 R=0.2104 NDCG=0.1376 COV=0.4188 LogPop=1.1220 SI=17.6520 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2753 NDCG=0.1539 COV=0.6306 LogPop=0.9930 SI=17.8381 (sampled(1pos+neg))
+Epoch 383 | loss=0.007522
+VAL metrics:
+  K=10: P=0.0210 R=0.2103 NDCG=0.1376 COV=0.4190 LogPop=1.1217 SI=17.6523 (sampled(1pos+neg))
+  K=20: P=0.0138 R=0.2752 NDCG=0.1539 COV=0.6306 LogPop=0.9929 SI=17.8382 (sampled(1pos+neg))
+Epoch 384 | loss=0.007481
+VAL metrics:
+  K=10: P=0.0210 R=0.2103 NDCG=0.1375 COV=0.4191 LogPop=1.1215 SI=17.6527 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2749 NDCG=0.1538 COV=0.6307 LogPop=0.9928 SI=17.8384 (sampled(1pos+neg))
+Epoch 385 | loss=0.007942
+VAL metrics:
+  K=10: P=0.0210 R=0.2103 NDCG=0.1375 COV=0.4192 LogPop=1.1213 SI=17.6530 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2746 NDCG=0.1536 COV=0.6308 LogPop=0.9927 SI=17.8385 (sampled(1pos+neg))
+Epoch 386 | loss=0.008120
+VAL metrics:
+  K=10: P=0.0210 R=0.2101 NDCG=0.1373 COV=0.4193 LogPop=1.1210 SI=17.6534 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2745 NDCG=0.1535 COV=0.6308 LogPop=0.9925 SI=17.8387 (sampled(1pos+neg))
+Epoch 387 | loss=0.007230
+VAL metrics:
+  K=10: P=0.0210 R=0.2103 NDCG=0.1372 COV=0.4194 LogPop=1.1208 SI=17.6537 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2744 NDCG=0.1533 COV=0.6308 LogPop=0.9924 SI=17.8389 (sampled(1pos+neg))
+Epoch 388 | loss=0.007640
+VAL metrics:
+  K=10: P=0.0210 R=0.2102 NDCG=0.1372 COV=0.4194 LogPop=1.1208 SI=17.6537 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2741 NDCG=0.1533 COV=0.6308 LogPop=0.9923 SI=17.8391 (sampled(1pos+neg))
+Epoch 389 | loss=0.007892
+VAL metrics:
+  K=10: P=0.0210 R=0.2102 NDCG=0.1371 COV=0.4195 LogPop=1.1206 SI=17.6540 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2743 NDCG=0.1532 COV=0.6309 LogPop=0.9922 SI=17.8392 (sampled(1pos+neg))
+Epoch 390 | loss=0.007975
+VAL metrics:
+  K=10: P=0.0210 R=0.2102 NDCG=0.1370 COV=0.4196 LogPop=1.1204 SI=17.6542 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2743 NDCG=0.1531 COV=0.6311 LogPop=0.9920 SI=17.8394 (sampled(1pos+neg))
+Epoch 391 | loss=0.008028
+VAL metrics:
+  K=10: P=0.0210 R=0.2100 NDCG=0.1369 COV=0.4197 LogPop=1.1201 SI=17.6547 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2744 NDCG=0.1531 COV=0.6313 LogPop=0.9919 SI=17.8396 (sampled(1pos+neg))
+Epoch 392 | loss=0.008364
+VAL metrics:
+  K=10: P=0.0210 R=0.2099 NDCG=0.1368 COV=0.4197 LogPop=1.1198 SI=17.6551 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2742 NDCG=0.1529 COV=0.6313 LogPop=0.9918 SI=17.8398 (sampled(1pos+neg))
+Epoch 393 | loss=0.007624
+VAL metrics:
+  K=10: P=0.0210 R=0.2096 NDCG=0.1366 COV=0.4199 LogPop=1.1196 SI=17.6555 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2741 NDCG=0.1528 COV=0.6312 LogPop=0.9917 SI=17.8400 (sampled(1pos+neg))
+Epoch 394 | loss=0.007595
+VAL metrics:
+  K=10: P=0.0210 R=0.2095 NDCG=0.1365 COV=0.4200 LogPop=1.1193 SI=17.6559 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2741 NDCG=0.1527 COV=0.6314 LogPop=0.9917 SI=17.8400 (sampled(1pos+neg))
+Epoch 395 | loss=0.007240
+VAL metrics:
+  K=10: P=0.0209 R=0.2095 NDCG=0.1365 COV=0.4200 LogPop=1.1191 SI=17.6562 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2740 NDCG=0.1527 COV=0.6314 LogPop=0.9916 SI=17.8401 (sampled(1pos+neg))
+Epoch 396 | loss=0.007343
+VAL metrics:
+  K=10: P=0.0209 R=0.2092 NDCG=0.1364 COV=0.4201 LogPop=1.1189 SI=17.6565 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2738 NDCG=0.1526 COV=0.6314 LogPop=0.9914 SI=17.8403 (sampled(1pos+neg))
+Epoch 397 | loss=0.007663
+VAL metrics:
+  K=10: P=0.0209 R=0.2092 NDCG=0.1363 COV=0.4203 LogPop=1.1186 SI=17.6569 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2734 NDCG=0.1524 COV=0.6314 LogPop=0.9913 SI=17.8404 (sampled(1pos+neg))
+Epoch 398 | loss=0.007744
+VAL metrics:
+  K=10: P=0.0209 R=0.2090 NDCG=0.1362 COV=0.4203 LogPop=1.1183 SI=17.6572 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2733 NDCG=0.1524 COV=0.6316 LogPop=0.9912 SI=17.8406 (sampled(1pos+neg))
+Epoch 399 | loss=0.007539
+VAL metrics:
+  K=10: P=0.0209 R=0.2088 NDCG=0.1362 COV=0.4205 LogPop=1.1180 SI=17.6577 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2733 NDCG=0.1524 COV=0.6317 LogPop=0.9911 SI=17.8408 (sampled(1pos+neg))
+Epoch 400 | loss=0.007528
+VAL metrics:
+  K=10: P=0.0209 R=0.2088 NDCG=0.1362 COV=0.4206 LogPop=1.1179 SI=17.6578 (sampled(1pos+neg))
+  K=20: P=0.0137 R=0.2732 NDCG=0.1524 COV=0.6316 LogPop=0.9910 SI=17.8409 (sampled(1pos+neg))
+
+TEST metrics:
+  K=10: P=0.0254 R=0.2540 NDCG=0.1722 COV=0.3512 LogPop=1.2412 SI=17.4799 (sampled(1pos+neg))
+  K=20: P=0.0155 R=0.3099 NDCG=0.1862 COV=0.5736 LogPop=1.0444 SI=17.7639 (sampled(1pos+neg))

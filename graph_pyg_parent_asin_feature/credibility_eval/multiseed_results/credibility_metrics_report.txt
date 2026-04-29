@@ -1,0 +1,22 @@
+Credibility Prediction Evaluation (Multiple Seeds)
+================================================
+Input directory: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions
+Number of seed files: 5
+
+Per-seed results:
+ seed                                                                                                                                                                                                                           file  n_samples      auc       f1  precision   recall  accuracy  brier_score      ece
+   42 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_42.csv       5745 0.823918 0.552562   0.621160 0.497608  0.794778     0.150575 0.092816
+   52 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_52.csv       5745 0.856841 0.515955   0.755263 0.391809  0.812533     0.131780 0.080782
+   62 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_62.csv       5745 0.868719 0.502664   0.756684 0.376330  0.805048     0.133105 0.100795
+   72 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_72.csv       5745 0.884598 0.613636   0.849879 0.480164  0.846127     0.114611 0.072215
+   82 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_82.csv       5745 0.828642 0.507111   0.619048 0.429456  0.788860     0.144103 0.059671
+
+Summary:
+     metric  n_seeds     mean      std  ci95_low  ci95_high         mean_pm_std
+        auc        5 0.852544 0.025973  0.829778   0.875310 0.852544 ± 0.025973
+         f1        5 0.538386 0.046424  0.497693   0.579078 0.538386 ± 0.046424
+  precision        5 0.720407 0.099269  0.633394   0.807420 0.720407 ± 0.099269
+     recall        5 0.435073 0.053146  0.388489   0.481658 0.435073 ± 0.053146
+   accuracy        5 0.809469 0.022435  0.789804   0.829134 0.809469 ± 0.022435
+brier_score        5 0.134835 0.013739  0.122792   0.146877 0.134835 ± 0.013739
+        ece        5 0.081256 0.016304  0.066965   0.095547 0.081256 ± 0.016304

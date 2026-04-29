@@ -1,0 +1,32 @@
+Loaded comparison table:
+        Activity         Credibility  ...  Improvement Recall@20  Users
+0  High Activity     Low Credibility  ...                 0.0571    175
+1  High Activity  Medium Credibility  ...                 0.0423    402
+2  High Activity    High Credibility  ...                 0.0530    792
+3   Low Activity     Low Credibility  ...                 0.0359   6568
+4   Low Activity  Medium Credibility  ...                 0.0303   5277
+
+[5 rows x 9 columns]
+
+Sorted by Improvement NDCG@10:
+          Activity  ...                                Group
+0    High Activity  ...       High Activity\nLow Credibility
+6  Medium Activity  ...     Medium Activity\nLow Credibility
+7  Medium Activity  ...  Medium Activity\nMedium Credibility
+2    High Activity  ...      High Activity\nHigh Credibility
+3     Low Activity  ...        Low Activity\nLow Credibility
+8  Medium Activity  ...    Medium Activity\nHigh Credibility
+4     Low Activity  ...     Low Activity\nMedium Credibility
+5     Low Activity  ...       Low Activity\nHigh Credibility
+1    High Activity  ...    High Activity\nMedium Credibility
+
+[9 rows x 10 columns]
+
+Plots saved in:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/plots
+
+Saved files:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/plots/ndcg10_bar_chart.png
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/plots/recall20_bar_chart.png
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/plots/ndcg10_improvement_heatmap.png
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/plots/recall20_improvement_heatmap.png

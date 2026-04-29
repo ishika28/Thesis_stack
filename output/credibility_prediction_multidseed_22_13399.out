@@ -1,0 +1,122 @@
+Using device: cuda
+Loading graph from: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/graph_parent_asin_feature.pt
+
+================ SEED 42 ================
+[SEED 42] labeled=28,722 train=22,977 test=5,745
+[SEED 42] Epoch 01 | loss=2.2863
+[SEED 42] Epoch 02 | loss=1.2772
+[SEED 42] Epoch 03 | loss=1.1036
+[SEED 42] Epoch 04 | loss=1.0254
+[SEED 42] Epoch 05 | loss=0.9866
+[SEED 42] Epoch 06 | loss=0.9625
+[SEED 42] Epoch 07 | loss=0.9456
+[SEED 42] Epoch 08 | loss=0.9303
+[SEED 42] Epoch 09 | loss=0.9097
+[SEED 42] Epoch 10 | loss=0.8978
+[SEED 42] Epoch 11 | loss=0.9067
+[SEED 42] Epoch 12 | loss=0.8723
+[SEED 42] Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_42.csv
+                        user_id  user_idx  y_true   y_score  y_pred  seed split
+0  AHVAO2EISHSFCRKZWM4HWNZ2QMFQ      3874       0  0.344573       0    42  test
+1  AGT2JM2VGEZD7NKADGKSCEHZB7CQ      4031       0  0.109071       0    42  test
+2  AFO4QD7LPY7T7SIJIQMREWTL7ZDA     55835       1  0.295700       0    42  test
+3  AERD2GHAB5VZHTHUVMVAYUHL4CYA       819       1  0.292673       0    42  test
+4  AHIKLIAHJPKLHAOIH6S6LH6W2OPQ     42284       1  0.589180       1    42  test
+
+================ SEED 52 ================
+[SEED 52] labeled=28,722 train=22,977 test=5,745
+[SEED 52] Epoch 01 | loss=79.2589
+[SEED 52] Epoch 02 | loss=1.7070
+[SEED 52] Epoch 03 | loss=1.3301
+[SEED 52] Epoch 04 | loss=1.2345
+[SEED 52] Epoch 05 | loss=1.2138
+[SEED 52] Epoch 06 | loss=1.2031
+[SEED 52] Epoch 07 | loss=1.1917
+[SEED 52] Epoch 08 | loss=1.1837
+[SEED 52] Epoch 09 | loss=1.1781
+[SEED 52] Epoch 10 | loss=1.1735
+[SEED 52] Epoch 11 | loss=1.1674
+[SEED 52] Epoch 12 | loss=1.1609
+[SEED 52] Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_52.csv
+                        user_id  user_idx  y_true   y_score  y_pred  seed split
+0  AH7LPV7YGOU4I4B4642QTQIFP6MA     41522       0  0.075577       0    52  test
+1  AE7BTHCCXCKOSE6J3FGAIX6NBDBQ     56867       0  0.416784       0    52  test
+2  AFUHQI57RBU4SVZEM55LB2FHAPWQ      2974       1  0.929283       1    52  test
+3  AFHYQ5WVAS4QGYZQKG3RN6FRAGMA     35225       1  0.103390       0    52  test
+4  AFOAZ3Y52IILFI3IXVRSALMO6YAQ     53867       0  0.173594       0    52  test
+
+================ SEED 62 ================
+[SEED 62] labeled=28,722 train=22,977 test=5,745
+[SEED 62] Epoch 01 | loss=123.9989
+[SEED 62] Epoch 02 | loss=1.5290
+[SEED 62] Epoch 03 | loss=1.2827
+[SEED 62] Epoch 04 | loss=1.2359
+[SEED 62] Epoch 05 | loss=1.2199
+[SEED 62] Epoch 06 | loss=1.2146
+[SEED 62] Epoch 07 | loss=1.2039
+[SEED 62] Epoch 08 | loss=1.2016
+[SEED 62] Epoch 09 | loss=1.1911
+[SEED 62] Epoch 10 | loss=1.1862
+[SEED 62] Epoch 11 | loss=1.1794
+[SEED 62] Epoch 12 | loss=1.1845
+[SEED 62] Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_62.csv
+                        user_id  user_idx  y_true   y_score  y_pred  seed split
+0  AHUC6ANNNTK3AX5WKFGORTSGLRFQ     19309       0  0.093450       0    62  test
+1  AFBQSPWGIDAXZL3ECKSHY4EQ5S4A     29059       0  0.162866       0    62  test
+2  AHX657EGPAH2OZRANCT25MNR2AMA     40658       1  0.279369       0    62  test
+3  AER7L72NNQZ2MNCXML542224CI2A     44134       0  0.340956       0    62  test
+4  AHQLVPHPSPMHRL6E367XAMAN5KGA     20778       0  0.271960       0    62  test
+
+================ SEED 72 ================
+[SEED 72] labeled=28,722 train=22,977 test=5,745
+[SEED 72] Epoch 01 | loss=90.8917
+[SEED 72] Epoch 02 | loss=1.5211
+[SEED 72] Epoch 03 | loss=1.3087
+[SEED 72] Epoch 04 | loss=1.2111
+[SEED 72] Epoch 05 | loss=1.1882
+[SEED 72] Epoch 06 | loss=1.1742
+[SEED 72] Epoch 07 | loss=1.1707
+[SEED 72] Epoch 08 | loss=1.1673
+[SEED 72] Epoch 09 | loss=1.1639
+[SEED 72] Epoch 10 | loss=1.1617
+[SEED 72] Epoch 11 | loss=1.1577
+[SEED 72] Epoch 12 | loss=1.1576
+[SEED 72] Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_72.csv
+                        user_id  user_idx  y_true   y_score  y_pred  seed split
+0  AHRMYFTHIKRGFG6V72Q6RG7INKDQ      9129       1  0.559662       1    72  test
+1  AHORBLPMCDMZRRAZLIGT2WQG3YMA     45139       1  0.998790       1    72  test
+2  AHIS3GDR4UJUUDZ64SIS5VUUOWHQ     22378       0  0.109727       0    72  test
+3  AGAEYYCAXOYIEGQDPA4CQSMRJEYA      7404       0  0.159842       0    72  test
+4  AGGOKK2D3PXDI7KFW2C7JLERAHVA     56470       1  0.200322       0    72  test
+
+================ SEED 82 ================
+[SEED 82] labeled=28,722 train=22,977 test=5,745
+[SEED 82] Epoch 01 | loss=1.9419
+[SEED 82] Epoch 02 | loss=1.2612
+[SEED 82] Epoch 03 | loss=1.1904
+[SEED 82] Epoch 04 | loss=1.0966
+[SEED 82] Epoch 05 | loss=1.0060
+[SEED 82] Epoch 06 | loss=0.9754
+[SEED 82] Epoch 07 | loss=0.9542
+[SEED 82] Epoch 08 | loss=0.9393
+[SEED 82] Epoch 09 | loss=0.9234
+[SEED 82] Epoch 10 | loss=0.9105
+[SEED 82] Epoch 11 | loss=0.8926
+[SEED 82] Epoch 12 | loss=0.8911
+[SEED 82] Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_82.csv
+                        user_id  user_idx  y_true   y_score  y_pred  seed split
+0  AHAWMRJUZS2SY3WANCM3XU7PCYIA      7010       0  0.494259       0    82  test
+1  AF424LDEWYYRKCHGIFDB44VWTLNA      5798       1  0.409555       0    82  test
+2  AEJCRR4VQSO2535H64Z5GXJR3ZTQ      2813       1  0.568062       1    82  test
+3  AE5V4YSLHRHWACDYJRP24AOXZVPA     28091       0  0.189071       0    82  test
+4  AGKHLEW2SOWHNMFQIJGBECAF7INQ         6       0  0.326296       0    82  test
+
+========== DONE ==========
+ seed  n_test  score_min  score_max                                                                                                                                                                                                                        out_csv
+   42    5745   0.000160        1.0 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_42.csv
+   52    5745   0.004489        1.0 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_52.csv
+   62    5745   0.022822        1.0 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_62.csv
+   72    5745   0.008006        1.0 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_72.csv
+   82    5745   0.000304        1.0 /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/credibility_predictions_test_seed_82.csv
+
+Saved summary: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/multiseed_predictions/multiseed_prediction_files_summary.csv

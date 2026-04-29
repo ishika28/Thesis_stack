@@ -1,0 +1,74 @@
+
+==================== RAW LightGCN user2idx vs Cred CSV ====================
+Users in user2idx: 58,867
+Cred CSV mode: user_id
+Matched users: 58,867 (100.00%)
+Missing users: 0 (0.00%)
+Credibility variation on matched users:
+  min=0.0000 mean=0.0703 median=0.0654 max=0.9949
+  std=0.0616 range=0.9949 unique_values=45,404
+  %==1.0 0.00% | %==0.0 0.00% | %<=0.2 99.30% | %<=0.5 99.72%
+  ✅ Credibility varies among matched users? True
+
+Bottom 10 users by credibility:
+  uid=AFRRNAXYVPXEWOHKHUTXWX274XFA  cred=0.0000
+  uid=AEA6T5OJXEYM376IU7UXZ2QGX3DA  cred=0.0000
+  uid=AHEZ7QYTTAWO4GDYW2RRGV2B2O4A  cred=0.0000
+  uid=AHZF6T5CKAF4UJMZHP2IFKRBUC6Q  cred=0.0000
+  uid=AGNS3HQX5ZJBCU5CYI2ZLJ7AXWGA  cred=0.0000
+  uid=AEKXM4F7DGVR2Y6MWGV75XCWY2ZA  cred=0.0000
+  uid=AEMW5NGFHGPO2T7PAG62RFKAN3NQ  cred=0.0000
+  uid=AGSUNNTODJ2SG7DDV3JU3XKHAPSQ  cred=0.0000
+  uid=AG6IKPFT4DWBFEY63OSOPUXLOVUQ  cred=0.0000
+  uid=AGAJVE523GWS55URTDQKRJOLAAPQ  cred=0.0000
+
+Top 10 users by credibility:
+  uid=AEXEZRZYKVGCQT5YAUV5DV2TVULA  cred=0.9949
+  uid=AG5URR6F6ZTUYTB6GFNHY4LHZEOA  cred=0.9933
+  uid=AFDZLRKGJ35VO2LCUJTOGBFK6F5Q  cred=0.9907
+  uid=AHIAVBHYMAF74KSFDQ5IP3ONQRYA  cred=0.9861
+  uid=AF53XNAQQC7UID3QRFTPSA66AYGQ  cred=0.9852
+  uid=AHUTDUFXWUEBYPFEHAEABGE523DQ  cred=0.9822
+  uid=AFAIDOLUE2Z5COEI2VBUD5AKQRHA  cred=0.9777
+  uid=AF45Z2U3BPBJVLHM6T4GG4QBRNHQ  cred=0.9616
+  uid=AEMOFPH25JO65RWIQ2ZCKKRE6LWQ  cred=0.9595
+  uid=AFC4NYTPGHB4LKHA5YT7QKTCXUYQ  cred=0.9559
+
+==================== CRED+POP LightGCN user2idx vs Cred CSV ====================
+Users in user2idx: 58,867
+Cred CSV mode: user_id
+Matched users: 58,867 (100.00%)
+Missing users: 0 (0.00%)
+Credibility variation on matched users:
+  min=0.0000 mean=0.0703 median=0.0654 max=0.9949
+  std=0.0616 range=0.9949 unique_values=45,404
+  %==1.0 0.00% | %==0.0 0.00% | %<=0.2 99.30% | %<=0.5 99.72%
+  ✅ Credibility varies among matched users? True
+
+Bottom 10 users by credibility:
+  uid=AFRRNAXYVPXEWOHKHUTXWX274XFA  cred=0.0000
+  uid=AEA6T5OJXEYM376IU7UXZ2QGX3DA  cred=0.0000
+  uid=AHEZ7QYTTAWO4GDYW2RRGV2B2O4A  cred=0.0000
+  uid=AHZF6T5CKAF4UJMZHP2IFKRBUC6Q  cred=0.0000
+  uid=AGNS3HQX5ZJBCU5CYI2ZLJ7AXWGA  cred=0.0000
+  uid=AEKXM4F7DGVR2Y6MWGV75XCWY2ZA  cred=0.0000
+  uid=AEMW5NGFHGPO2T7PAG62RFKAN3NQ  cred=0.0000
+  uid=AGSUNNTODJ2SG7DDV3JU3XKHAPSQ  cred=0.0000
+  uid=AG6IKPFT4DWBFEY63OSOPUXLOVUQ  cred=0.0000
+  uid=AGAJVE523GWS55URTDQKRJOLAAPQ  cred=0.0000
+
+Top 10 users by credibility:
+  uid=AEXEZRZYKVGCQT5YAUV5DV2TVULA  cred=0.9949
+  uid=AG5URR6F6ZTUYTB6GFNHY4LHZEOA  cred=0.9933
+  uid=AFDZLRKGJ35VO2LCUJTOGBFK6F5Q  cred=0.9907
+  uid=AHIAVBHYMAF74KSFDQ5IP3ONQRYA  cred=0.9861
+  uid=AF53XNAQQC7UID3QRFTPSA66AYGQ  cred=0.9852
+  uid=AHUTDUFXWUEBYPFEHAEABGE523DQ  cred=0.9822
+  uid=AFAIDOLUE2Z5COEI2VBUD5AKQRHA  cred=0.9777
+  uid=AF45Z2U3BPBJVLHM6T4GG4QBRNHQ  cred=0.9616
+  uid=AEMOFPH25JO65RWIQ2ZCKKRE6LWQ  cred=0.9595
+  uid=AFC4NYTPGHB4LKHA5YT7QKTCXUYQ  cred=0.9559
+
+==================== EXTRA CHECK ====================
+Same user_id set between RAW and CRED runs? True
+Total index mismatches: 0 (out of 58,867)

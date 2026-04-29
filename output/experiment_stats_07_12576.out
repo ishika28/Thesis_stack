@@ -1,0 +1,33 @@
+Using output directory: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/stat_results
+Saved combined recommendation CSV to: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/stat_results/combined_results.csv
+Using recommendation input: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/stat_results/combined_results.csv
+
+Recommendation summary saved to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/stat_results/recommendation_summary.csv
+
+Recommendation paired tests saved to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/stat_results/recommendation_paired_tests.csv
+
+Recommendation summary preview:
+     model      metric  n_seeds     mean      std  ci95_low  ci95_high     mean_pm_std             ci95
+  baseline      ndcg10        5 0.174068 0.001468  0.172245   0.175891 0.1741 ± 0.0015 [0.1722, 0.1759]
+cred_aware      ndcg10        5 0.187596 0.001865  0.185280   0.189912 0.1876 ± 0.0019 [0.1853, 0.1899]
+  baseline      ndcg20        5 0.187491 0.001221  0.185974   0.189007 0.1875 ± 0.0012 [0.1860, 0.1890]
+cred_aware      ndcg20        5 0.203793 0.001507  0.201921   0.205665 0.2038 ± 0.0015 [0.2019, 0.2057]
+  baseline precision10        5 0.025609 0.000158  0.025413   0.025806 0.0256 ± 0.0002 [0.0254, 0.0258]
+cred_aware precision10        5 0.027946 0.000275  0.027605   0.028288 0.0279 ± 0.0003 [0.0276, 0.0283]
+  baseline precision20        5 0.015467 0.000057  0.015397   0.015537 0.0155 ± 0.0001 [0.0154, 0.0155]
+cred_aware precision20        5 0.017190 0.000065  0.017110   0.017271 0.0172 ± 0.0001 [0.0171, 0.0173]
+  baseline    recall10        5 0.256092 0.001582  0.254128   0.258055 0.2561 ± 0.0016 [0.2541, 0.2581]
+cred_aware    recall10        5 0.279464 0.002751  0.276049   0.282879 0.2795 ± 0.0028 [0.2760, 0.2829]
+  baseline    recall20        5 0.309343 0.001132  0.307938   0.310748 0.3093 ± 0.0011 [0.3079, 0.3107]
+cred_aware    recall20        5 0.343801 0.001296  0.342191   0.345410 0.3438 ± 0.0013 [0.3422, 0.3454]
+
+Paired test results:
+     metric  n_pairs  baseline_mean  compare_mean  mean_difference  std_difference  diff_ci95_low  diff_ci95_high  t_statistic  p_value  cohens_d_paired  significant_p_lt_0_05
+     ndcg10        5       0.174068      0.187596         0.013527        0.003232       0.009515        0.017540     9.359840 0.000726         4.185848                   True
+     ndcg20        5       0.187491      0.203793         0.016302        0.002617       0.013053        0.019552    13.928534 0.000154         6.229030                   True
+precision10        5       0.025609      0.027946         0.002337        0.000415       0.001822        0.002853    12.584724 0.000229         5.628060                   True
+precision20        5       0.015467      0.017190         0.001723        0.000117       0.001578        0.001868    32.994873 0.000005        14.755756                   True
+   recall10        5       0.256092      0.279464         0.023372        0.004153       0.018216        0.028529    12.584724 0.000229         5.628060                   True
+   recall20        5       0.309343      0.343801         0.034458        0.002335       0.031558        0.037358    32.994873 0.000005        14.755756                   True

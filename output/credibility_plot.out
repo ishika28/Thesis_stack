@@ -1,0 +1,19 @@
+
+Columns in CSV:
+['user_id', 'user_idx', 'credibility']
+
+Head:
+                        user_id  user_idx  credibility
+0  AFKZENTNBQ7A7V7UXW5JJI6UGRYQ         0     0.985682
+1  AGGZ357AO26RQZVRLGU4D4N52DZQ         1     0.980403
+2  AGKASBHYZPGTEPO6LWZPVJWB2BVA         2     0.322627
+3  AG2L7H23R5LLKDKLBEF2Q3L2MVDA         3     0.233124
+4  AGCI7FAH4GL5FI65HYLKWTMFZ2CQ         4     0.565541
+
+Detected label_col: None
+Detected score_col: credibility
+Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/graph_pyg_parent_asin_feature/plots/credibility_distribution.png
+
+Label column not found -> skipping Option 2.
+
+Done. Plots saved to: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/graph_pyg_parent_asin_feature/plots

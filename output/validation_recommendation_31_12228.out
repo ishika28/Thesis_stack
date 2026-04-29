@@ -1,0 +1,86 @@
+Baseline columns: ['user_idx', 'precision10', 'recall10', 'ndcg10', 'precision20', 'recall20', 'ndcg20']
+Cred-aware columns: ['user_idx', 'precision10', 'recall10', 'ndcg10', 'precision20', 'recall20', 'ndcg20']
+Credibility columns: ['user_id', 'user_idx', 'credibility']
+After baseline + cred-aware merge: (22317, 13)
+After adding credibility: (22317, 15)
+interaction_df shape: (58867, 2)
+After adding interaction_count: (22317, 16)
+
+Grouped comparison summary:
+   activity_bucket          cred_group  ...  ndcg20_diff  user_count
+0    High Activity     Low Credibility  ...     0.030907         175
+1    High Activity  Medium Credibility  ...     0.010656         402
+2    High Activity    High Credibility  ...     0.022053         792
+3     Low Activity     Low Credibility  ...     0.020202        6568
+4     Low Activity  Medium Credibility  ...     0.017741        5277
+5     Low Activity    High Credibility  ...     0.018751        3285
+6  Medium Activity     Low Credibility  ...     0.027481         696
+7  Medium Activity  Medium Credibility  ...     0.021874        1765
+8  Medium Activity    High Credibility  ...     0.019701        3357
+
+[9 rows x 21 columns]
+
+% Users improved summary:
+   activity_bucket  ... pct_ndcg20_improved
+0    High Activity  ...           18.285714
+1    High Activity  ...           13.432836
+2    High Activity  ...           16.287879
+3     Low Activity  ...           15.027406
+4     Low Activity  ...           14.724275
+5     Low Activity  ...           15.038052
+6  Medium Activity  ...           16.810345
+7  Medium Activity  ...           14.504249
+8  Medium Activity  ...           14.983616
+
+[9 rows x 9 columns]
+
+Final summary:
+   activity_bucket  ... pct_ndcg20_improved
+0    High Activity  ...           18.285714
+1    High Activity  ...           13.432836
+2    High Activity  ...           16.287879
+3     Low Activity  ...           15.027406
+4     Low Activity  ...           14.724275
+5     Low Activity  ...           15.038052
+6  Medium Activity  ...           16.810345
+7  Medium Activity  ...           14.504249
+8  Medium Activity  ...           14.983616
+
+[9 rows x 28 columns]
+
+Saved user-level comparison to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/baseline_vs_credibility_aware_user_level.csv
+
+Saved grouped summary to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/baseline_vs_credibility_aware_validation.csv
+
+Mean NDCG@10 Improvement (Cred-aware - Baseline):
+cred_group       Low Credibility  Medium Credibility  High Credibility
+activity_bucket                                                       
+High Activity           0.034606            0.004742          0.019473
+Low Activity            0.018791            0.017262          0.016974
+Medium Activity         0.027024            0.021278          0.018614
+
+Mean Recall@20 Improvement (Cred-aware - Baseline):
+cred_group       Low Credibility  Medium Credibility  High Credibility
+activity_bucket                                                       
+High Activity           0.057143            0.042289          0.053030
+Low Activity            0.035932            0.030320          0.035921
+Medium Activity         0.033046            0.026062          0.035150
+
+=== FINAL COMPARISON TABLE ===
+          Activity         Credibility  ...  Improvement Recall@20  Users
+0    High Activity     Low Credibility  ...                 0.0571    175
+1    High Activity  Medium Credibility  ...                 0.0423    402
+2    High Activity    High Credibility  ...                 0.0530    792
+3     Low Activity     Low Credibility  ...                 0.0359   6568
+4     Low Activity  Medium Credibility  ...                 0.0303   5277
+5     Low Activity    High Credibility  ...                 0.0359   3285
+6  Medium Activity     Low Credibility  ...                 0.0330    696
+7  Medium Activity  Medium Credibility  ...                 0.0261   1765
+8  Medium Activity    High Credibility  ...                 0.0352   3357
+
+[9 rows x 9 columns]
+
+Saved final comparison table to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/final_comparison_table.csv

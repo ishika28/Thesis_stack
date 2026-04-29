@@ -1,0 +1,8 @@
+
+=== Credibility Prediction Evaluation (Single Seed) ===
+ n_samples  threshold      auc       f1  precision   recall  accuracy  brier_score      ece  tp   tn  fp  fn
+      5745        0.5 0.819411 0.565464   0.586207 0.546138  0.786249     0.153392 0.093611 799 3718 564 664
+
+Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/results_single_seed/credibility_metrics_single_seed.csv
+Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/results_single_seed/reliability_table_single_seed.csv
+Saved: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/results_single_seed/credibility_report_single_seed.txt

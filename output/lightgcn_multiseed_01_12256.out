@@ -1,0 +1,55 @@
+Graph files exist. Skipping construction.
+
+================================================================================
+Running baseline LightGCN for seed=42
+================================================================================
+Finished seed 42
+Saved log: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_42_console_output.txt
+Saved CSV: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_42_results.csv
+Saved JSON: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_42_results.json
+
+================================================================================
+Running baseline LightGCN for seed=52
+================================================================================
+Finished seed 52
+Saved log: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_52_console_output.txt
+Saved CSV: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_52_results.csv
+Saved JSON: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_52_results.json
+
+================================================================================
+Running baseline LightGCN for seed=62
+================================================================================
+Finished seed 62
+Saved log: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_62_console_output.txt
+Saved CSV: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_62_results.csv
+Saved JSON: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_62_results.json
+
+================================================================================
+Running baseline LightGCN for seed=72
+================================================================================
+Finished seed 72
+Saved log: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_72_console_output.txt
+Saved CSV: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_72_results.csv
+Saved JSON: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_72_results.json
+
+================================================================================
+Running baseline LightGCN for seed=82
+================================================================================
+Finished seed 82
+Saved log: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_82_console_output.txt
+Saved CSV: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_82_results.csv
+Saved JSON: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs/baseline_seed_82_results.json
+
+✅ Multi-seed baseline results saved to:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/baseline_multiseed_results.csv
+
+Per-seed outputs folder:
+/home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/dataset/lightgcn_pipeline_parent/multiseed/per_seed_outputs
+
+Results preview:
+ seed    model  best_epoch  val_recall_selectedK  precision10  recall10   ndcg10  precision20  recall20   ndcg20
+   42 baseline          38              0.311542     0.025402  0.254022 0.172197     0.015493  0.309853 0.186229
+   52 baseline          38              0.307755     0.025801  0.258010 0.175454     0.015546  0.310929 0.188773
+   62 baseline          38              0.312173     0.025729  0.257293 0.175658     0.015470  0.309405 0.188825
+   72 baseline          48              0.310685     0.025541  0.255411 0.173334     0.015416  0.308330 0.186692
+   82 baseline          37              0.306357     0.025572  0.255724 0.173699     0.015410  0.308196 0.186933

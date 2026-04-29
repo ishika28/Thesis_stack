@@ -1,0 +1,14 @@
+Credibility Prediction Evaluation (Single Seed)
+=============================================
+Input file: /home/dsai-st125024/project/Beyond-Binary-Fake-User-Detection-A-Credibility-Aware-Graph-based-Recommender-System/graph_pyg_parent_asin_feature/credibility_eval/credibility_predictions_test.csv
+
+Samples:    5745
+AUC:        0.819411
+F1:         0.565464
+Precision:  0.586207
+Recall:     0.546138
+Accuracy:   0.786249
+Brier:      0.153392
+ECE:        0.093611
+
+TP: 799 | TN: 3718 | FP: 564 | FN: 664
